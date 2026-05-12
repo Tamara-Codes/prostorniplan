@@ -11,7 +11,7 @@ export default function Header() {
           </div>
           <div className="block">
             <div className="font-display font-bold text-navy-800 text-[15px] sm:text-[17px] leading-tight">
-              Marica <span className="italic font-medium text-coral-500">zna</span>
+              <span className="italic font-medium text-coral-500">Marica</span> zna
             </div>
             <div className="hidden sm:block text-[11px] text-navy-400 font-medium tracking-wide italic">
               Radar prostornih planova.

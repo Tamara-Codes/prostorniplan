@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="max-w-content mx-auto px-5 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div>
           <div className="font-display font-bold text-navy-800 text-sm">
-            Marica <span className="italic font-medium text-coral-500">zna</span>
+            <span className="italic font-medium text-coral-500">Marica</span> zna
           </div>
           <p className="text-xs text-navy-400 mt-0.5">
             Radar promjena prostornih planova hrvatskih općina.
