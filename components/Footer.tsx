@@ -5,9 +5,8 @@ export default function Footer() {
     <footer className="hidden lg:block border-t border-sand-200/80 bg-sand-50">
       <div className="max-w-content mx-auto px-5 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div>
-          <div className="font-display italic text-[15px] leading-none tracking-[-0.01em]">
-            <span className="font-bold text-navy-800">Marica</span>
-            <span className="ml-1.5 font-normal text-coral-500">zna</span>
+          <div className="font-display font-extrabold text-navy-800 text-[16px] leading-none tracking-[-0.02em]">
+            Marica zna
           </div>
           <p className="text-xs text-navy-400 mt-1.5">
             Radar promjena prostornih planova hrvatskih općina.
