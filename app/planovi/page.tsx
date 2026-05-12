@@ -37,7 +37,7 @@ export default function PlanoviPage() {
               Planovi koji <span className="italic text-coral-500">vrijede</span> za vaše općine.
             </h1>
             <p className="text-base sm:text-lg lg:text-xl text-navy-500 leading-relaxed max-w-2xl">
-              Svi važeći prostorni planovi u jednom indeksu. PePe automatski zna sve njihove odredbe i odgovara na pitanja s referencom na članak.
+              Svi važeći prostorni planovi u jednom indeksu. Marica automatski zna sve njihove odredbe i odgovara na pitanja s referencom na članak.
             </p>
           </div>
 
@@ -65,7 +65,7 @@ export default function PlanoviPage() {
               >
                 <path d="M21 12a8 8 0 0 1-12.5 6.6L3 20l1.5-5.2A8 8 0 1 1 21 12z" />
               </svg>
-              Pitaj PePe-a o bilo kojem planu →
+              Pitaj Maricu o bilo kojem planu →
             </Link>
           </div>
         </div>

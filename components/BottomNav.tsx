@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
 const items = [
   { href: "/radar", label: "Radar", icon: RadarIcon },
   { href: "/planovi", label: "Planovi", icon: BookIcon },
-  { href: "/asistent", label: "PePe", icon: ChatIcon },
+  { href: "/asistent", label: "Marica", icon: ChatIcon },
   { href: "/postavke", label: "Postavke", icon: SettingsIcon },
 ];
 

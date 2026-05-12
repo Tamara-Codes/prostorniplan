@@ -92,7 +92,7 @@ export default function PlanCard({ plan }: { plan: Plan }) {
           >
             <path d="M21 12a8 8 0 0 1-12.5 6.6L3 20l1.5-5.2A8 8 0 1 1 21 12z" />
           </svg>
-          PePe zna o ovom planu
+          Marica zna o ovom planu
         </span>
         {plan.izvori_pdf[0] ? (
           <a

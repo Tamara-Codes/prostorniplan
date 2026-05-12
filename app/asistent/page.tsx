@@ -15,7 +15,7 @@ const SUGGESTIONS = [
 const INITIAL: Message = {
   role: "model",
   content:
-    "Bok, ja sam PePe. Mogu Vam objasniti što se promijenilo u općinama koje pratite, kako promjene utječu na Vaše projekte, i pokazati izvore. Što Vas zanima?",
+    "Bok, ja sam Marica. Mogu Vam objasniti što se promijenilo u općinama koje pratite, kako promjene utječu na Vaše projekte, i pokazati izvore. Što Vas zanima?",
 };
 
 export default function AsistentPage() {
@@ -85,20 +85,20 @@ export default function AsistentPage() {
   }
 
   return (
-    <div className="max-w-content mx-auto px-4 sm:px-5 py-6 sm:py-10">
-      <header className="mb-5 sm:mb-7">
-        <div className="stamp text-coral-600 mb-3 sm:mb-4">
-          <span aria-hidden>💬</span> Razgovor s PePe-om
+    <div className="max-w-content mx-auto px-4 sm:px-5 pt-4 sm:pt-6 pb-3 sm:pb-4 flex flex-col h-[calc(100svh-144px)] lg:h-[calc(100dvh-72px)]">
+      <header className="mb-3 sm:mb-4 shrink-0">
+        <div className="stamp text-coral-600 mb-2 sm:mb-3">
+          <span aria-hidden>💬</span> Marica zna
         </div>
-        <h1 className="font-display font-bold text-2xl sm:text-3xl lg:text-4xl text-navy-900 leading-tight mb-1">
-          Pitajte <span className="italic text-coral-500">PePe</span> što Vas zanima.
+        <h1 className="font-display font-bold text-xl sm:text-2xl lg:text-3xl text-navy-900 leading-tight mb-1">
+          Pitajte <span className="italic text-coral-500">Maricu</span> što Vas zanima.
         </h1>
-        <p className="text-sm sm:text-base text-navy-500">
-          PePe (Prostorni Plan) zna sve o Vašim općinama. Ne izmišlja podatke — ako nešto ne zna, jasno će reći.
+        <p className="hidden sm:block text-sm text-navy-500">
+          Marica zna sve o Vašim općinama. Ne izmišlja podatke — ako nešto ne zna, jasno će reći.
         </p>
       </header>
 
-      <div className="bg-white rounded-2xl border border-sand-200/80 flex flex-col h-[calc(100dvh-280px)] sm:h-[calc(100dvh-260px)] lg:h-[calc(100dvh-220px)] min-h-[400px] overflow-hidden">
+      <div className="bg-white rounded-2xl border border-sand-200/80 flex flex-col flex-1 min-h-0 overflow-hidden">
         <div className="flex-1 overflow-y-auto px-4 sm:px-6 py-5 space-y-3">
           {messages.map((m, i) => {
             const isPendingStream =

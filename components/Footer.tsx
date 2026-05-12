@@ -20,7 +20,7 @@ export default function Footer() {
             Planovi
           </Link>
           <Link href="/asistent" className="hover:text-navy-700 transition-colors">
-            PePe
+            Marica
           </Link>
           <Link href="/postavke" className="hover:text-navy-700 transition-colors">
             Postavke

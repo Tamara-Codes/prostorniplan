@@ -35,7 +35,7 @@ export default function Header() {
             href="/asistent"
             className="hidden lg:block text-sm text-navy-500 hover:text-navy-800 transition-colors"
           >
-            PePe
+            Marica
           </Link>
           <Link
             href="/postavke"
