@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+  <rect width="300" height="400" fill="#e6efe2"/>
+  <!-- coastline -->
+  <path d="M0 220 Q 80 200 140 230 T 300 215 L 300 400 L 0 400 Z" fill="#a8d3e0" opacity="0.85"/>
+  <!-- expanded harbor zone L2 (larger, pushed inland by ~18m) -->
+  <rect x="50" y="180" width="160" height="60" fill="#d4a373" opacity="0.85" stroke="#7a5c2e" stroke-width="1.5"/>
+  <text x="130" y="215" font-family="ui-sans-serif, sans-serif" font-size="10" fill="#3a3a40" text-anchor="middle" font-weight="700">L2 — luka (proširena)</text>
+  <!-- delta highlight -->
+  <rect x="50" y="180" width="160" height="20" fill="#1d6d4f" opacity="0.18" stroke="#1d6d4f" stroke-width="1" stroke-dasharray="3 2"/>
+  <!-- street grid -->
+  <g stroke="#9aa39a" stroke-width="0.5" opacity="0.5">
+    <line x1="0" y1="60" x2="300" y2="55"/>
+    <line x1="0" y1="100" x2="300" y2="95"/>
+    <line x1="0" y1="140" x2="300" y2="138"/>
+    <line x1="0" y1="170" x2="300" y2="168"/>
+    <line x1="50" y1="0" x2="55" y2="180"/>
+    <line x1="120" y1="0" x2="125" y2="180"/>
+    <line x1="200" y1="0" x2="205" y2="180"/>
+    <line x1="260" y1="0" x2="265" y2="200"/>
+  </g>
+  <!-- residential blocks (some removed where harbor expanded) -->
+  <g fill="#f4d8a5" opacity="0.6" stroke="#a17a3c" stroke-width="0.5">
+    <rect x="20" y="65" width="25" height="30"/>
+    <rect x="65" y="65" width="50" height="30"/>
+    <rect x="135" y="65" width="60" height="30"/>
+    <rect x="215" y="65" width="50" height="30"/>
+    <rect x="20" y="105" width="25" height="30"/>
+    <rect x="65" y="105" width="50" height="30"/>
+    <rect x="135" y="105" width="60" height="30"/>
+    <rect x="215" y="105" width="50" height="30"/>
+    <rect x="20" y="145" width="25" height="30"/>
+    <rect x="215" y="145" width="50" height="30"/>
+  </g>
+  <!-- legend -->
+  <rect x="10" y="360" width="280" height="32" fill="white" opacity="0.95" stroke="#1d6d4f"/>
+  <text x="20" y="375" font-family="ui-sans-serif" font-size="9" fill="#3a3a40" font-weight="700">Karta 4.2 — Korištenje i namjena površina</text>
+  <text x="20" y="386" font-family="ui-sans-serif" font-size="8" fill="#1d6d4f" font-weight="600">Verzija: IV. izmjene (2026) · L2 proširen za ~18 m prema kopnu</text>
+</svg>

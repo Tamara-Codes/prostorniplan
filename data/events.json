@@ -1,0 +1,176 @@
+[
+  {
+    "id": "evt-2026-04-25-crikvenica-iv",
+    "uuid": "f43bcf8d-d128-413e-95cd-874d72d4bdbb",
+    "opcina_id": "crikvenica",
+    "opcina_naziv": "Grad Crikvenica",
+    "vrsta_plana": "PPUO",
+    "naziv_plana": "IV. Izmjene i dopune Prostornog plana uređenja Grada Crikvenice",
+    "oznaka": "HR-ISPU-PPUO-08-00012-R04",
+    "datum_objave": "2026-04-25",
+    "datum_stupanja": "2026-04-25",
+    "tip_promjene": "textual",
+    "status": "rendered",
+    "sazetak": "Promjena maksimalne visine zgrada u zoni mješovite namjene M3, novi koeficijenti parkirnih mjesta za poslovne djelatnosti, te uvođenje članka 17a. o maloprodajnim objektima u zoni M4.",
+    "topic_tags": ["visina_zgrada", "parking", "poslovna_namjena", "mjesovita_zona"],
+    "izvori": {
+      "izmjena_pdf": "/maps/placeholder-izmjena.pdf",
+      "stari_plan_pdf": "/maps/placeholder-stari-plan.pdf",
+      "ekatalog_url": "https://katalog.mgipu.hr/"
+    },
+    "diffs": [
+      {
+        "id": "d1",
+        "clanak": "23",
+        "stavak": "2",
+        "pattern": "word_substitution",
+        "confidence": 100,
+        "amendment_text": "U članku 23. stavku 2. riječi 'do 12 m' zamjenjuju se riječima 'do 15 m'.",
+        "context_before": "Maksimalna visina zgrade u zoni M3 iznosi ",
+        "old_words": "do 12 m",
+        "new_words": "do 15 m",
+        "context_after": " mjereno od najniže točke konačno zaravnatog terena uz pročelje zgrade do najviše točke vanjskog ruba krovišta."
+      },
+      {
+        "id": "d2",
+        "clanak": "31",
+        "stavak": "1",
+        "pattern": "word_substitution",
+        "confidence": 100,
+        "amendment_text": "U članku 31. stavku 1. broj '1,5' zamjenjuje se brojem '2,0'.",
+        "context_before": "Za građevine poslovne namjene osigurava se ",
+        "old_words": "1,5",
+        "new_words": "2,0",
+        "context_after": " parkirno mjesto na svakih 50 m² bruto razvijene površine."
+      },
+      {
+        "id": "d3",
+        "clanak": "17a",
+        "stavak": null,
+        "pattern": "article_insertion",
+        "confidence": 100,
+        "amendment_text": "Iza članka 17. dodaje se članak 17a. koji glasi: 'Na području zone M4 dozvoljena je izgradnja objekata namijenjenih maloprodaji do 800 m² bruto razvijene površine, uz uvjet osiguranja minimalno 25 parkirnih mjesta na vlastitoj parceli.'",
+        "new_full_text": "Na području zone M4 dozvoljena je izgradnja objekata namijenjenih maloprodaji do 800 m² bruto razvijene površine, uz uvjet osiguranja minimalno 25 parkirnih mjesta na vlastitoj parceli."
+      }
+    ]
+  },
+  {
+    "id": "evt-2026-04-24-opatija-upu-luka",
+    "uuid": "a712e3d2-9f88-4112-b0fd-2ab8c1d44721",
+    "opcina_id": "opatija",
+    "opcina_naziv": "Grad Opatija",
+    "vrsta_plana": "UPU",
+    "naziv_plana": "Izmjene i dopune Urbanističkog plana uređenja luke Opatija",
+    "oznaka": "HR-ISPU-UPU-08-00037-R02",
+    "datum_objave": "2026-04-24",
+    "datum_stupanja": "2026-04-24",
+    "tip_promjene": "kartografski",
+    "status": "rendered",
+    "sazetak": "Promjena obuhvata zone L2 (lučka namjena) — pomicanje granice prema kopnu za cca 18 m. Ažurirana karta 4.2 — Korištenje i namjena površina.",
+    "topic_tags": ["luka", "obala", "kartografski_prikaz"],
+    "izvori": {
+      "stara_karta": "/maps/opatija-stara-4-2.svg",
+      "nova_karta": "/maps/opatija-nova-4-2.svg",
+      "izmjena_pdf": "/maps/placeholder-izmjena.pdf",
+      "ekatalog_url": "https://katalog.mgipu.hr/"
+    }
+  },
+  {
+    "id": "evt-2026-04-22-rijeka-dpu",
+    "uuid": "c89d4f1a-2e55-4818-aa92-1b5d8c93ee0a",
+    "opcina_id": "rijeka",
+    "opcina_naziv": "Grad Rijeka",
+    "vrsta_plana": "DPU",
+    "naziv_plana": "II. Izmjene i dopune Detaljnog plana uređenja Poslovne zone Kukuljanovo",
+    "oznaka": "HR-ISPU-DPU-08-00104-R02",
+    "datum_objave": "2026-04-22",
+    "datum_stupanja": "2026-04-22",
+    "tip_promjene": "textual",
+    "status": "rendered",
+    "sazetak": "Dodano je 5 novih građevinskih čestica u istočnom dijelu zone, uvedeni su uvjeti za skladišne objekte tipa 'logistički centar' s minimalnom visinom 14 m.",
+    "topic_tags": ["poslovna_zona", "skladiste", "logistika"],
+    "izvori": {
+      "izmjena_pdf": "/maps/placeholder-izmjena.pdf",
+      "stari_plan_pdf": "/maps/placeholder-stari-plan.pdf",
+      "ekatalog_url": "https://katalog.mgipu.hr/"
+    },
+    "diffs": [
+      {
+        "id": "d1",
+        "clanak": "8",
+        "stavak": "3",
+        "pattern": "paragraph_replacement",
+        "confidence": 100,
+        "amendment_text": "Stavak 3. članka 8. mijenja se i glasi: 'Maksimalna visina skladišnih objekata tipa logistički centar iznosi 14 m mjereno od konačno zaravnatog terena. Maksimalni koeficijent izgrađenosti čestice (kig) iznosi 0,7.'",
+        "old_full_text": "Maksimalna visina skladišnih objekata iznosi 9 m mjereno od konačno zaravnatog terena. Maksimalni koeficijent izgrađenosti čestice (kig) iznosi 0,5.",
+        "new_full_text": "Maksimalna visina skladišnih objekata tipa logistički centar iznosi 14 m mjereno od konačno zaravnatog terena. Maksimalni koeficijent izgrađenosti čestice (kig) iznosi 0,7."
+      }
+    ]
+  },
+  {
+    "id": "evt-2026-03-15-lovran-iii",
+    "uuid": "5f1c0b4a-7e44-4d3f-9a2c-3f8e7c1b2d09",
+    "opcina_id": "lovran",
+    "opcina_naziv": "Općina Lovran",
+    "vrsta_plana": "PPUO",
+    "naziv_plana": "III. Izmjene i dopune Prostornog plana uređenja Općine Lovran",
+    "oznaka": "HR-ISPU-PPUO-08-00029-R03",
+    "datum_objave": "2026-03-15",
+    "datum_stupanja": "2026-03-15",
+    "tip_promjene": "textual",
+    "status": "compliance_lag",
+    "sazetak": "Promjene u zoni stambeno-poslovne namjene M2 (centar Lovrana) i u uvjetima za rekonstrukciju postojećih građevina u zaštićenoj jezgri.",
+    "compliance": {
+      "zakonski_rok_dana": 30,
+      "dana_proslo": 42,
+      "dana_kasni": 12,
+      "rok_isteka": "2026-04-14",
+      "danas": "2026-04-26",
+      "poruka": "Općina nije objavila pročišćeni tekst u zakonskom roku od 30 dana (Zakon o prostornom uređenju). Trenutno kasni 12 dana."
+    },
+    "topic_tags": ["centar", "stambeno_poslovna", "zasticena_jezgra"],
+    "izvori": {
+      "izmjena_pdf": "/maps/placeholder-izmjena.pdf",
+      "stari_plan_pdf": "/maps/placeholder-stari-plan.pdf",
+      "ekatalog_url": "https://katalog.mgipu.hr/"
+    },
+    "diffs": [
+      {
+        "id": "d1",
+        "clanak": "14",
+        "stavak": "2",
+        "pattern": "word_substitution",
+        "confidence": 100,
+        "amendment_text": "U članku 14. stavku 2. riječi 'isključivo prizemne' zamjenjuju se riječima 'najviše dvoetažne'.",
+        "context_before": "U zaštićenoj jezgri Lovrana dozvoljene su rekonstrukcije postojećih građevina ",
+        "old_words": "isključivo prizemne",
+        "new_words": "najviše dvoetažne",
+        "context_after": " katnosti, uz očuvanje povijesnog volumena."
+      }
+    ]
+  },
+  {
+    "id": "evt-2026-04-26-moscenicka-pending",
+    "uuid": "9b3a7d22-1c44-4f8a-b2dd-4d6e0a91f783",
+    "opcina_id": "moscenicka-draga",
+    "opcina_naziv": "Općina Mošćenička Draga",
+    "vrsta_plana": "PPUO",
+    "naziv_plana": "V. Izmjene i dopune Prostornog plana uređenja Općine Mošćenička Draga",
+    "oznaka": "HR-ISPU-PPUO-08-00045-R05",
+    "datum_objave": "2026-04-26",
+    "datum_stupanja": "2026-04-26",
+    "tip_promjene": "textual",
+    "status": "pending_review",
+    "sazetak": "Detektirana izmjena. Tamara provjerava — parser nije siguran u članak 31. zbog nestandardne formulacije.",
+    "pending_review": {
+      "razlog": "Parser nije pouzdano rekonstruirao razliku za članak 31. — formulacija 'odredba se mijenja u skladu s izmjenom članka 14. ovog Plana' nije jednoznačna.",
+      "ocekivano_javljanje": "U narednih 2–4 sata Tamara pregledava izmjenu i ručno priprema prikaz razlike. Bit ćete obaviješteni kad bude spremno."
+    },
+    "topic_tags": ["nepoznato"],
+    "izvori": {
+      "izmjena_pdf": "/maps/placeholder-izmjena.pdf",
+      "stari_plan_pdf": "/maps/placeholder-stari-plan.pdf",
+      "ekatalog_url": "https://katalog.mgipu.hr/"
+    }
+  }
+]

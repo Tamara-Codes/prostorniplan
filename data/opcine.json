@@ -1,0 +1,25 @@
+{
+  "user": {
+    "ime": "Hrvoje",
+    "firma": "Hrvojev arhitektonski ured",
+    "email": "hrvoje@example.hr"
+  },
+  "zupanija": {
+    "id": 8,
+    "naziv": "Primorsko-goranska"
+  },
+  "pretplaceno": [
+    { "id": "crikvenica", "naziv": "Grad Crikvenica", "tip": "grad", "subscribed": true },
+    { "id": "opatija", "naziv": "Grad Opatija", "tip": "grad", "subscribed": true },
+    { "id": "rijeka", "naziv": "Grad Rijeka", "tip": "grad", "subscribed": true },
+    { "id": "lovran", "naziv": "Općina Lovran", "tip": "općina", "subscribed": true },
+    { "id": "moscenicka-draga", "naziv": "Općina Mošćenička Draga", "tip": "općina", "subscribed": true }
+  ],
+  "vrste_planova": [
+    { "code": "PPUO", "naziv": "Prostorni plan uređenja općine/grada", "subscribed": true },
+    { "code": "GUP", "naziv": "Generalni urbanistički plan", "subscribed": true },
+    { "code": "UPU", "naziv": "Urbanistički plan uređenja", "subscribed": true },
+    { "code": "DPU", "naziv": "Detaljni plan uređenja", "subscribed": true },
+    { "code": "PPŽ", "naziv": "Prostorni plan županije", "subscribed": false }
+  ]
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "crikvenica-ppuo",
+    "opcina_id": "crikvenica",
+    "opcina_naziv": "Grad Crikvenica",
+    "vrsta_plana": "PPUO",
+    "naziv": "Prostorni plan uređenja Grada Crikvenice — pročišćeni tekst nakon IV. izmjena",
+    "oznaka": "HR-ISPU-PPUO-08-00012",
+    "verzija": "IV.4",
+    "datum_verzije": "2026-04-25",
+    "broj_clanaka": 12,
+    "izvor": {
+      "tip": "rekonstrukcija_unutar_roka",
+      "naslov": "prostorniplan rekonstrukcija",
+      "napomena": "Općina ima zakonski rok od 30 dana (do 2026-05-25) za objavu službenog pročišćenog teksta. Do tada koristi se naša automatska rekonstrukcija (parser je s 100% sigurnošću primijenio sve izmjene)."
+    },
+    "izvori_pdf": [
+      "/maps/placeholder-izmjena.pdf",
+      "/maps/placeholder-stari-plan.pdf"
+    ],
+    "articles": [
+      { "broj": "1", "naslov": "Općenite odredbe", "tekst": "Ovim Prostornim planom uređenja Grada Crikvenice (u daljnjem tekstu: Plan) određuju se uvjeti uređenja prostora na području Grada Crikvenice. Plan se primjenjuje na cijelom obuhvatu administrativnog područja Grada uključujući naselja Crikvenica, Selce, Jadranovo i Dramalj." },
+      { "broj": "5", "naslov": "Namjena površina", "tekst": "Površine na području obuhvata Plana razvrstane su u sljedeće namjene: stambena (S), mješovita (M), poslovna (P), gospodarska (G), javna i društvena (D), sportsko-rekreacijska (R), zaštitna zelena (Z), prometna (PR) i ostale. Svaka namjena ima dodatne podzone (npr. M1, M2, M3, M4) s različitim uvjetima izgradnje." },
+      { "broj": "11", "naslov": "Stambena namjena (S)", "tekst": "U zonama stambene namjene (S1, S2) dozvoljena je izgradnja obiteljskih i višestambenih zgrada, uz prateće sadržaje stanovanja (garaže, ostave, vrtne kućice). Najveći koeficijent izgrađenosti čestice (kig) u zoni S1 iznosi 0,3, a u zoni S2 iznosi 0,4." },
+      { "broj": "17a", "naslov": "Maloprodajni objekti u zoni M4 (NOVO)", "tekst": "Na području zone M4 dozvoljena je izgradnja objekata namijenjenih maloprodaji do 800 m² bruto razvijene površine, uz uvjet osiguranja minimalno 25 parkirnih mjesta na vlastitoj parceli. Ovaj članak dodan je IV. izmjenama i dopunama (stupanje na snagu 2026-04-25)." },
+      { "broj": "23", "naslov": "Maksimalna visina zgrada u mješovitoj zoni M3", "tekst": "U zoni mješovite namjene M3 dozvoljena je izgradnja zgrada s pratećim poslovnim sadržajima u prizemlju. Maksimalna visina zgrade u zoni M3 iznosi do 15 m mjereno od najniže točke konačno zaravnatog terena uz pročelje zgrade do najviše točke vanjskog ruba krovišta. Maksimalna katnost je P+3+Pk. Napomena: visina je s 12 m povećana na 15 m IV. izmjenama (2026-04-25)." },
+      { "broj": "26", "naslov": "Pomorsko dobro i obala", "tekst": "U pojasu pomorskog dobra zabranjena je izgradnja građevina osim onih nužnih za korištenje obale (mulovi, pristani, kupališta, sanitarni čvorovi). Sve intervencije u pojasu od 70 m od obalne crte zahtijevaju suglasnost županijskog tijela nadležnog za pomorstvo." },
+      { "broj": "31", "naslov": "Parkirna mjesta", "tekst": "Za građevine poslovne namjene osigurava se 2,0 parkirnih mjesta na svakih 50 m² bruto razvijene površine. Za stambenu namjenu osigurava se najmanje 1 parkirno mjesto po stambenoj jedinici. Parkirna mjesta moraju biti smještena na vlastitoj parceli ili u javnoj garaži unutar 200 m. Napomena: koeficijent je s 1,5 povećan na 2,0 IV. izmjenama (2026-04-25)." },
+      { "broj": "34", "naslov": "Gospodarska zona E1 (Šmrika)", "tekst": "U gospodarskoj zoni E1 (Šmrika) dozvoljena je izgradnja proizvodnih, skladišnih i servisnih objekata. Maksimalna visina objekata iznosi 12 m. Maksimalni kig iznosi 0,7. Najmanje 20% površine čestice mora biti hortikulturno uređeno." },
+      { "broj": "42", "naslov": "Sportsko-rekreacijske površine (R)", "tekst": "U zonama sportsko-rekreacijske namjene (R1, R2) dozvoljena je izgradnja sportskih objekata, kupališta, šetnica i pratećih ugostiteljskih sadržaja do 200 m² po objektu. Maksimalni kig iznosi 0,2." },
+      { "broj": "55", "naslov": "Provedbene odredbe", "tekst": "Za sve zahvate u prostoru obvezna je prethodna informacija o uvjetima i mogućnostima gradnje koju izdaje upravno tijelo za prostorno uređenje. Plan se provodi po pravilima propisanim Zakonom o prostornom uređenju i Zakonom o gradnji." }
+    ]
+  },
+  {
+    "id": "opatija-upu-luka",
+    "opcina_id": "opatija",
+    "opcina_naziv": "Grad Opatija",
+    "vrsta_plana": "UPU",
+    "naziv": "Urbanistički plan uređenja luke Opatija — pročišćeni tekst nakon zadnjih izmjena",
+    "oznaka": "HR-ISPU-UPU-08-00037",
+    "verzija": "II.2",
+    "datum_verzije": "2026-04-24",
+    "broj_clanaka": 8,
+    "izvor": {
+      "tip": "rekonstrukcija_unutar_roka",
+      "naslov": "prostorniplan rekonstrukcija",
+      "napomena": "Izmjena je primarno kartografska (proširenje zone L2). Pročišćeni tekst tehnički nije nužan jer odredbe nisu mijenjane, ali grafički prilozi su zamijenjeni. Općina ima 30 dana za objavu novog grafičkog kompleta."
+    },
+    "izvori_pdf": ["/maps/placeholder-izmjena.pdf"],
+    "articles": [
+      { "broj": "1", "naslov": "Predmet plana", "tekst": "Ovaj urbanistički plan uređenja obuhvaća područje luke Opatija sa svim pripadajućim akvatorijima, mulovima i kopnenim dijelom u funkciji luke." },
+      { "broj": "4", "naslov": "Zona L2 — lučka namjena", "tekst": "U zoni L2 dozvoljena je izgradnja lučkih građevina (mulovi, pristani, lučke zgrade za putnike i nautičare, sanitarni čvorovi, agencije). IV. izmjenama (2026-04-24) granica zone L2 pomaknuta je za cca 18 m prema kopnu radi proširenja kapaciteta priveza." },
+      { "broj": "6", "naslov": "Zona L3 — turistička lučka namjena", "tekst": "Zona L3 namijenjena je marini i pratećim turističkim sadržajima. Dozvoljena je izgradnja zgrada do dvije etaže (P+1) za potrebe charter agencija i ugostiteljstva. Maksimalni kig iznosi 0,4." },
+      { "broj": "8", "naslov": "Pristup obali za građane", "tekst": "Najmanje 30% obalne linije unutar obuhvata mora ostati javno dostupno bez naplate. Šetnica obalom mora biti kontinuirana." }
+    ]
+  },
+  {
+    "id": "rijeka-dpu-kukuljanovo",
+    "opcina_id": "rijeka",
+    "opcina_naziv": "Grad Rijeka",
+    "vrsta_plana": "DPU",
+    "naziv": "Detaljni plan uređenja Poslovne zone Kukuljanovo — pročišćeni tekst nakon II. izmjena",
+    "oznaka": "HR-ISPU-DPU-08-00104",
+    "verzija": "II.2",
+    "datum_verzije": "2026-04-22",
+    "broj_clanaka": 10,
+    "izvor": {
+      "tip": "rekonstrukcija_unutar_roka",
+      "naslov": "prostorniplan rekonstrukcija",
+      "napomena": "Općina ima rok do 2026-05-22 za objavu službenog pročišćenog teksta. Naša rekonstrukcija primijenila je II. izmjene s 100% sigurnošću."
+    },
+    "izvori_pdf": ["/maps/placeholder-izmjena.pdf"],
+    "articles": [
+      { "broj": "1", "naslov": "Predmet i obuhvat", "tekst": "Detaljni plan uređenja Poslovne zone Kukuljanovo obuhvaća područje od cca 142 ha namijenjeno proizvodnim, skladišnim, logističkim i uslužnim djelatnostima." },
+      { "broj": "3", "naslov": "Razgraničenje zona", "tekst": "Unutar obuhvata definirane su zone: K1 (proizvodnja), K2 (skladištenje), K3 (logistički centri), U (uslužne djelatnosti), Z (zelene tampon površine). II. izmjenama dodano je 5 novih građevinskih čestica u istočnom dijelu zone K3." },
+      { "broj": "8", "naslov": "Skladišni i logistički objekti", "tekst": "Maksimalna visina skladišnih objekata tipa logistički centar iznosi 14 m mjereno od konačno zaravnatog terena. Maksimalni koeficijent izgrađenosti čestice (kig) iznosi 0,7. Napomena: II. izmjenama (2026-04-22) cijeli stavak 3. ovog članka je zamijenjen — prije su bili 9 m i kig 0,5." },
+      { "broj": "11", "naslov": "Prometna infrastruktura", "tekst": "Glavni pristupni kolnik je preko čvora Kukuljanovo na autocesti A6. Unutar zone obvezni su kolnički putovi minimalne širine 7 m za teretni promet i 5,5 m za osobni." },
+      { "broj": "14", "naslov": "Zelene tampon površine", "tekst": "Najmanje 15% ukupne površine zone mora biti hortikulturno uređeno kao tampon prema okolnim stambenim područjima. Tampon širine min 20 m obvezan je prema istočnom rubu prema naselju Kukuljanovo." }
+    ]
+  },
+  {
+    "id": "lovran-ppuo",
+    "opcina_id": "lovran",
+    "opcina_naziv": "Općina Lovran",
+    "vrsta_plana": "PPUO",
+    "naziv": "Prostorni plan uređenja Općine Lovran — pročišćeni tekst nakon III. izmjena",
+    "oznaka": "HR-ISPU-PPUO-08-00029",
+    "verzija": "III.3",
+    "datum_verzije": "2026-03-15",
+    "broj_clanaka": 9,
+    "izvor": {
+      "tip": "rekonstrukcija_zbog_kasnjenja",
+      "naslov": "prostorniplan rekonstrukcija (općina kasni)",
+      "napomena": "Općina kasni 12 dana iznad zakonskog roka od 30 dana za objavu pročišćenog teksta. Naša rekonstrukcija primijenila je III. izmjene s 100% sigurnošću. Kad općina objavi službeni pročišćeni tekst, ovaj će biti zamijenjen."
+    },
+    "izvori_pdf": ["/maps/placeholder-izmjena.pdf"],
+    "articles": [
+      { "broj": "1", "naslov": "Obuhvat plana", "tekst": "Plan obuhvaća područje Općine Lovran uključujući naselja Lovran, Liganj, Tuliševica i Lovranska Draga." },
+      { "broj": "8", "naslov": "Mješovita namjena (M)", "tekst": "U zoni mješovite namjene dozvoljena je izgradnja stambenih i mješovitih stambeno-poslovnih zgrada. U zoni M2 (centar Lovrana) maksimalni kig iznosi 0,5, a maksimalna katnost je P+2+Pk." },
+      { "broj": "14", "naslov": "Rekonstrukcija u zaštićenoj jezgri", "tekst": "U zaštićenoj jezgri Lovrana dozvoljene su rekonstrukcije postojećih građevina najviše dvoetažne katnosti, uz očuvanje povijesnog volumena. Sve intervencije zahtijevaju prethodnu suglasnost konzervatorskog odjela. Napomena: 'isključivo prizemne' zamijenjeno je s 'najviše dvoetažne' III. izmjenama (2026-03-15)." },
+      { "broj": "18", "naslov": "Javne i društvene građevine", "tekst": "U zonama D (javna i društvena namjena) dozvoljena je izgradnja škola, vrtića, zdravstvenih objekata, doma kulture i sličnog. Maksimalni kig iznosi 0,4." },
+      { "broj": "25", "naslov": "Pomorsko dobro", "tekst": "Pojas pomorskog dobra od 25 m od obalne crte čuva se kao javna površina. Sve postojeće građevine u tom pojasu mogu se rekonstruirati u istom volumenu." }
+    ]
+  },
+  {
+    "id": "moscenicka-ppuo",
+    "opcina_id": "moscenicka-draga",
+    "opcina_naziv": "Općina Mošćenička Draga",
+    "vrsta_plana": "PPUO",
+    "naziv": "Prostorni plan uređenja Općine Mošćenička Draga — pročišćeni tekst (verzija prije V. izmjena)",
+    "oznaka": "HR-ISPU-PPUO-08-00045",
+    "verzija": "IV.4",
+    "datum_verzije": "2024-09-12",
+    "broj_clanaka": 8,
+    "izvor": {
+      "tip": "stara_verzija_pending_review",
+      "naslov": "verzija prije zadnje izmjene",
+      "napomena": "V. izmjene i dopune stupile su na snagu 2026-04-26, ali je njihova primjena u obradi (parser nije siguran u članak 31.). Tamara ručno provjerava. Do tada koristi se verzija prije V. izmjena."
+    },
+    "izvori_pdf": ["/maps/placeholder-stari-plan.pdf"],
+    "articles": [
+      { "broj": "1", "naslov": "Obuhvat", "tekst": "Plan obuhvaća područje Općine Mošćenička Draga uključujući naselja Mošćenička Draga, Mošćenice, Brseč i Sv. Petar." },
+      { "broj": "12", "naslov": "Stambena izgradnja u Mošćenicama", "tekst": "U povijesnoj jezgri Mošćenica dozvoljene su isključivo rekonstrukcije postojećih građevina uz strogo očuvanje volumena i materijala. Nove gradnje nisu dozvoljene." },
+      { "broj": "20", "naslov": "Turistička namjena (T)", "tekst": "U zonama T1 (hoteli) dozvoljena je izgradnja smještajnih objekata kategorije 4 zvjezdice ili više. Maksimalni kig iznosi 0,3, a katnost P+2." },
+      { "broj": "28", "naslov": "Zaštitne zelene površine", "tekst": "Pojas šume oko jezgre Brseč i Mošćenica čuva se kao zaštitna zelena površina (Z1). U toj zoni nije dozvoljena nikakva izgradnja osim šumarskih i uslužnih objekata vezanih uz zaštitu." }
+    ]
+  }
+]
