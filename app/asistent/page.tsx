@@ -85,7 +85,7 @@ export default function AsistentPage() {
   }
 
   return (
-    <div className="max-w-content mx-auto px-4 sm:px-5 pt-4 sm:pt-6 pb-3 sm:pb-4 flex flex-col h-[calc(100svh-144px)] lg:h-[calc(100dvh-72px)]">
+    <div className="max-w-content mx-auto px-4 sm:px-5 pt-4 sm:pt-6 pb-3 sm:pb-4 flex flex-col h-[calc(100svh-144px)] lg:h-[calc(100dvh-188px)]">
       <header className="mb-3 sm:mb-4 shrink-0">
         <div className="stamp text-coral-600 mb-2 sm:mb-3">
           <span aria-hidden>💬</span> Marica zna

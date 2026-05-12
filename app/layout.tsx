@@ -19,8 +19,8 @@ const fraunces = Fraunces({
 
 export const metadata: Metadata = {
   title: {
-    default: "prostorniplan — radar prostornih planova",
-    template: "%s — prostorniplan",
+    default: "Marica zna — radar prostornih planova",
+    template: "%s — Marica zna",
   },
   description:
     "Pratimo izmjene prostornih planova hrvatskih općina i javljamo vam se kad nešto utječe na vaše projekte.",

@@ -1,4 +1,4 @@
-# prostorniplan — demo
+# Marica zna — demo
 
 Mobile-first demo of a spatial-plan monitoring product for Croatian architects/urbanists, built around the eKatalog (ISPU) data model. Tailored as a coffee-meeting demo for **Hrvoje** in **Primorsko-goranska županija**.
 

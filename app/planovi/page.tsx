@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { plansForSubscribedOpcine, opcineData } from "@/lib/data";
 import PlanCard from "@/components/PlanCard";
 
@@ -46,27 +45,6 @@ export default function PlanoviPage() {
             <StatCard label="Službeni pročišćeni" value={stats.sluzbeni} />
             <StatCard label="Naša rekonstrukcija" value={stats.rekonstrukcija} />
             <StatCard label="Stara (u obradi)" value={stats.pending} />
-          </div>
-
-          <div className="mt-6">
-            <Link
-              href="/asistent"
-              className="inline-flex items-center gap-2 px-5 py-3 bg-navy-800 hover:bg-navy-700 text-white font-semibold rounded-xl transition-colors text-sm shadow-sm hover:shadow-lg hover:shadow-navy-800/20"
-            >
-              <svg
-                width="16"
-                height="16"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <path d="M21 12a8 8 0 0 1-12.5 6.6L3 20l1.5-5.2A8 8 0 1 1 21 12z" />
-              </svg>
-              Pitaj Maricu o bilo kojem planu →
-            </Link>
           </div>
         </div>
       </section>

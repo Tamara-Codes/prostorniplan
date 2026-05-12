@@ -11,7 +11,7 @@
     "broj_clanaka": 12,
     "izvor": {
       "tip": "rekonstrukcija_unutar_roka",
-      "naslov": "prostorniplan rekonstrukcija",
+      "naslov": "Marica zna — rekonstrukcija",
       "napomena": "Općina ima zakonski rok od 30 dana (do 2026-05-25) za objavu službenog pročišćenog teksta. Do tada koristi se naša automatska rekonstrukcija (parser je s 100% sigurnošću primijenio sve izmjene)."
     },
     "izvori_pdf": [
@@ -43,7 +43,7 @@
     "broj_clanaka": 8,
     "izvor": {
       "tip": "rekonstrukcija_unutar_roka",
-      "naslov": "prostorniplan rekonstrukcija",
+      "naslov": "Marica zna — rekonstrukcija",
       "napomena": "Izmjena je primarno kartografska (proširenje zone L2). Pročišćeni tekst tehnički nije nužan jer odredbe nisu mijenjane, ali grafički prilozi su zamijenjeni. Općina ima 30 dana za objavu novog grafičkog kompleta."
     },
     "izvori_pdf": ["/maps/placeholder-izmjena.pdf"],
@@ -66,7 +66,7 @@
     "broj_clanaka": 10,
     "izvor": {
       "tip": "rekonstrukcija_unutar_roka",
-      "naslov": "prostorniplan rekonstrukcija",
+      "naslov": "Marica zna — rekonstrukcija",
       "napomena": "Općina ima rok do 2026-05-22 za objavu službenog pročišćenog teksta. Naša rekonstrukcija primijenila je II. izmjene s 100% sigurnošću."
     },
     "izvori_pdf": ["/maps/placeholder-izmjena.pdf"],
@@ -90,7 +90,7 @@
     "broj_clanaka": 9,
     "izvor": {
       "tip": "rekonstrukcija_zbog_kasnjenja",
-      "naslov": "prostorniplan rekonstrukcija (općina kasni)",
+      "naslov": "Marica zna — rekonstrukcija (općina kasni)",
       "napomena": "Općina kasni 12 dana iznad zakonskog roka od 30 dana za objavu pročišćenog teksta. Naša rekonstrukcija primijenila je III. izmjene s 100% sigurnošću. Kad općina objavi službeni pročišćeni tekst, ovaj će biti zamijenjen."
     },
     "izvori_pdf": ["/maps/placeholder-izmjena.pdf"],
