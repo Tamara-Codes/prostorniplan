@@ -1,14 +1,16 @@
 import { cn } from "@/lib/utils";
-import MarkdownText from "./MarkdownText";
+import MarkdownText, { type CitationMarker, type SourceRef } from "./MarkdownText";
 import ThinkingIndicator from "./ThinkingIndicator";
 
 type Props = {
   role: "user" | "model";
   content: string;
+  sources?: SourceRef[];
   pending?: boolean;
+  onCite?: (cite: CitationMarker) => void;
 };
 
-export default function ChatBubble({ role, content, pending }: Props) {
+export default function ChatBubble({ role, content, sources, pending, onCite }: Props) {
   const isUser = role === "user";
   const showThinking = pending && !isUser && !content;
   return (
@@ -18,7 +20,7 @@ export default function ChatBubble({ role, content, pending }: Props) {
           "max-w-[92%] sm:max-w-[80%] rounded-2xl px-4 py-3 text-[15px]",
           isUser
             ? "bg-navy-800 text-white rounded-br-md whitespace-pre-wrap"
-            : "bg-white border border-sand-200/80 text-navy-800 rounded-bl-md shadow-sm"
+            : "bg-coral-50 border border-coral-200 text-navy-900 rounded-bl-md shadow-sm"
         )}
       >
         {showThinking ? (
@@ -26,11 +28,8 @@ export default function ChatBubble({ role, content, pending }: Props) {
         ) : isUser ? (
           <>{content}</>
         ) : (
-          <MarkdownText text={content} />
+          <MarkdownText text={content} sources={sources} onCite={onCite} />
         )}
-        {pending && !showThinking ? (
-          <span className="inline-block w-1.5 h-4 ml-1 bg-current opacity-50 animate-pulse align-middle" />
-        ) : null}
       </div>
     </div>
   );

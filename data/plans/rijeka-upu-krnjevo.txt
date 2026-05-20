@@ -1,0 +1,1254 @@
+[STRANICA 1]
+                 republika hrvatska
+                 primorsko-goranska županija
+                 grad rijeka
+urbanistički plan uređenja dijela područja krnjevo
+knjiga 1
+veljača, 2018.
+                 urbanistički studio rijeka d.o.o.
+                 prostorno i urbanističko planiranje, projektiranje i zaštita okoliša
+                 rijeka, strossmayerova 3/2    tel 051 374 007 tel/fax 051 327 232      e-mail urb-studio-ri@ri.t-com.hr
+[STRANICA 2]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                       08/16
+PROSTORNI PLAN:                             URBANISTIČKI PLAN UREĐENJA
+                                            DIJELA PODRUČJA KRNJEVO
+BROJ ELABORATA:                             08/16
+NOSITELJ IZRADE:                            REPUBLIKA HRVATSKA
+                                            PRIMORSKO-GORANSKA ŽUPANIJA
+                                            GRAD RIJEKA
+                                            ODJEL GRADSKE UPRAVE ZA RAZVOJ, URBANIZAM,
+                                            EKOLOGIJU I GOSPODARENJE ZEMLJIŠTEM
+PROČELNIK:                                  dr.sc. SRĐAN ŠKUNCA, dipl.ing.arh. i građ.
+ODGOVORNA OSOBA
+ZA PRAĆENJE IZRADE
+I DONOŠENJA PLANA:                          MAJA LAKOŠ HLAVICA, dipl.ing.arh.
+IZRAĐIVAČ:                                  URBANISTIČKI STUDIO RIJEKA d.o.o.
+ODGOVORNI VODITELJ:                         TATJANA RAKOVAC, dipl.ing.arh.
+STRUČNI TIM U IZRADI PLANA: TATJANA RAKOVAC, dipl.ing.arh.
+                            MARA KUČAN SMEŠNY, dipl.ing.arh.
+                            ZDENKA KRUŠIĆ KATALINIĆ, dipl.ing.građ.
+                            DAVOR PAVUŠEK, struč.spec.ing.aedif.
+                            MARINO URODA, dipl.ing.građ.
+                            ALEKSANDAR ĆIKOVIĆ, dipl.ing.el.
+                            LOVRO MATKOVIĆ, dipl.ing.el.
+                            DAVOR ŽANETIĆ, dipl.ing.stroj.
+                            dr.sc. IVAN URODA
+                            DUBRAVKA PRPIĆ, dipl.iur.
+                            mr.sc. VIŠNJA HINIĆ, dipl.ing.biokem.
+SURADNICI:                                  KRISTIJAN MATAŠIĆ, građ.teh.
+                                            ŽELJKA MRŠIĆ, upr.ref.
+DATUM IZRADE:                               veljača, 2018. godine.
+ODGOVORNA OSOBA
+IZRAĐIVAČA:                                 TATJANA RAKOVAC, dipl.ing.arh.
+urbanistički studio rijeka d.o.o.                                                           2
+[STRANICA 3]
+     grad rijeka
+     urbanistički plan uređenja dijela područja krnjevo                                                                    08/16
+       Županija                                                                           PRIMORSKO-GORANSKA ŽUPANIJA
+       Grad                                                                                               GRAD RIJEKA
+       Naziv prostornog plana:                            URBANISTIČKI PLAN UREĐENJA DIJELA PODRUČJA KRNJEVO
+       Odluka predstavničkog tijela o izradi plana                           Odluka predstavničkog tijela o donošenju plana
+       (službeno glasilo):                                                                                (službeno glasilo):
+       “Službene novine Grada Rijeke” broj 13/16                                  “Službene novine Grada Rijeke” broj 4/18
+         Javna rasprava (datum objave):
+                                                                                                           Javni uvid održan:
+         "Novi list"           03.11.2017.
+                                                                                                       od 13.11.2017. godine
+         "www.mgipu.hr"        03.11.2017.
+                                                                                                       do 12.12.2017. godine
+         „www.rijeka.hr“       03.11.2017.
+       Pečat tijela odgovornog za provođenje javne                          Odgovorna osoba za provođenje javne rasprave:
+       rasprave:                                                                          Maja Lakoš Hlavica, dipl.ing.arh.
+                                                                                       _______________________
+                                                                                          (ime, prezime i potpis)
+       Suglasnost na plan prema članku 108. Zakona o prostornom uređenju (“Narodne novine” broj 153/13, 65/17),
+       broj suglasnosti klasa: 350-02/18-13/11, ur.broj: 531-05-01-18-02 datum: 09. veljače 2018. godine
+       Pravna osoba/tijelo koje je izradilo plan:
+                     urbanistički studio rijeka d.o.o.
+                     prostorno i urbanističko, planiranje, projektiranje i zaštita okoliša
+                     rijeka strossmayerova 3/II tel 051 374 007 tel/fax 051 327 232 e-mail urb-studio-ri@ri.t-com.hr
+       Pečat pravne osobe/tijela koje je izradilo plan:                                                   Odgovorna osoba:
+                                                                                                Tatjana Rakovac, dipl.ing.arh.
+                                                                                              _________________________
+                                                                                                     (ime, prezime i potpis)
+       Odgovorni voditelj:                                                                      Tatjana Rakovac, dipl.ing.arh.
+       Stručni tim u izradi plana:                             6. Aleksandar Ćiković, dipl.ing.el.
+1.     Tatjana Rakovac, dipl.ing.arh.                          7. Lovro Matković, dipl.ing.el.
+2.     Mara Kučan Smešny, dipl.ing.arh.                        8. Davor Žanetić, dipl.ing.stroj.
+3.     Zdenka Krušić Katalinić, dipl.ing.građ.                 9. dr.sc. Ivan Uroda
+4.     Davor Pavušek, struč.spec.ing.aedif.                    10. Dubravka Prpić, dipl.iur.
+5.     Marino Uroda, dipl.ing.građ.                            11. mr.sc. Višnja Hinić, dipl.ing.biokem.
+       Pečat predstavničkog tijela:                                                              Predsjednik Općinskog vijeća:
+                                                                                                    Tihomir Čordašev, dipl.oec.
+                                                                                                ________________________
+                                                                                                      (ime, prezime i potpis)
+       Istovjetnost ovog prostornog plana s izvornikom                                                Pečat nadležnog tijela:
+       ovjerava:
+       _____________________
+       (ime, prezime i potpis)
+     urbanistički studio rijeka d.o.o.                                                                                            3
+[STRANICA 4]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                          08/16
+SADRŽAJ ELABORATA
+knjiga 1
+0.        DOKUMENTACIJA
+A.        TEKSTUALNI DIO – ODREDBE ZA PROVOĐENJE
+B.        GRAFIČKI DIO - KARTOGRAFSKI PRIKAZI
+knjiga 2
+C.        PRILOZI PLANA
+     I.   OBRAZLOŽENJE PLANA
+  II.     POPIS SEKTORSKIH STRATEGIJA, PLANOVA, STUDIJA I DRUGIH DOKUMENATA PROPISANIH
+          POSEBNIM ZAKONIMA U SKLADU S KOJIMA SE UTVRĐUJU ZAHTJEVI ZA IZRADU PLANA
+ III.     POPIS SEKTORSKIH DOKUMENATA I PROPISA KOJE JE BILO POTREBNO POŠTIVATI U IZRADI PLANA
+ IV.      ZAHTJEVI JAVNOPRAVNIH TIJELA IZ ČLANKA 90. ZAKONA
+  V.      SAŽETAK ZA JAVNOST
+ VI.      IZVJEŠĆE O JAVNOJ RASPRAVI
+VII.      EVIDENCIJA POSTUPKA IZRADE I DONOŠENJA PLANA
+VIII.     SUGLASNOST MINISTARSTVA IZ ČLANKA 108. ZAKONA
+urbanistički studio rijeka d.o.o.                                                                4
+[STRANICA 5]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                             08/16
+knjiga 1
+SADRŽAJ:
+0.       DOKUMENTACIJA
+0.1.     IZVOD IZ SUDSKOG REGISTRA PRAVNE OSOBE KOJA OBAVLJA STRUČNE POSLOVE PROSTORNOG
+         UREĐENJA
+0.2.     SUGLASNOST MINISTARSTVA ZA OBAVLJANJE STRUČNIH POSLOVA PROSTORNOG UREĐENJA
+0.3.     IMENOVANJE ODGOVORNOG VODITELJA IZRADE NACRTA PRIJEDLOGA DOKUMENTA PROSTORNOG
+         UREĐENJA
+0.4.     IZJAVA ODGOVORNOG VODITELJA IZRADE NACRTA PRIJEDLOGA DOKUMENTA PROSTORNOG
+         UREĐENJA
+0.5.     RJEŠENJE O UPISU U IMENIK OVLAŠTENIH ARHITEKATA URBANISTA
+A.          TEKSTUALNI DIO
+I.          OPĆE ODREDBE
+II.         ODREDBE ZA PROVOĐENJE
+1.       Uvjeti određivanja i razgraničavanja površina javnih i drugih namjena
+2.       Uvjeti smještaja građevina gospodarskih djelatnosti
+2.1.     Smještaj građevine i uređenje građevne čestice
+2.2.     Oblikovanje građevine
+3.       Uvjeti i način gradnje stambenih građevina
+3.1.     Smještaj i uređenje građevne čestice
+3.2.     Oblikovanje građevine
+4.       Uvjeti uređenja odnosno gradnje, rekonstrukcije i opremanja prometne, elektroničke
+         komunikacijske i komunalne mreže s pripadajućim objektima i površinama
+4.1.     Uvjeti gradnje prometne mreže
+4.1.1. Javna parkirališta i garaže
+4.1.2. Smještaj vozila na građevnoj čestici
+4.1.3. Pješačke površine
+4.2.     Uvjeti gradnje elektroničke komunikacijske mreže
+4.3.     Uvjeti gradnje komunalne infrastrukturne mreže
+4.3.1. Vodoopskrba
+4.3.2. Odvodnja otpadnih voda
+4.3.2.1. Odvodnja sanitarnih otpadnih voda
+4.3.2.2 Odvodnja oborinskih voda
+4.3.3. Elektroenergetika
+4.3.4. Javna rasvjeta
+4.3.5. Opskrba plinom
+5.       Uvjeti uređenja javnih i zaštitnih zelenih površina
+6.       Mjere zaštite prirodnih i kulturno-povijesnih cjelina i građevina ambijentalnih vrijednosti
+7.       Gospodarenje otpadom
+8.       Mjere sprječavanja nepovoljna utjecaja na okoliš
+urbanistički studio rijeka d.o.o.                                                                  5
+[STRANICA 6]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                              08/16
+8.1.        Mjere zaštite zraka
+8.2.        Mjere zaštite voda
+8.3.        Mjere zaštite tla
+8.4.        Mjere zaštite od buke
+8.5.        Mjere zaštite od svjetlosnog onečišćenja
+8.6.        Mjere zaštite od elektromagnetskog zračenja
+8.7.        Mjere posebne zaštite
+8.7.1.      Mjere zaštite od požara
+8.7.2.      Mjere zaštite od potresa
+8.7.3.      Mjere sklanjanja ljudi
+9.          Mjere provedbe plana
+9.1.        Uvjeti povezivanja sa željezničkim stajalištem Krnjevo
+III.        ZAVRŠNE ODREDBE
+PRILOG: Tablica 1.
+Tablica 1.a: Uvjeti gradnje na površini poslovne - pretežito trgovačke namjene (K2)
+Tablica 1.b: Uvjeti gradnje na površini mješovite - pretežito poslovne namjene (M2)
+Tablica 1.c: Uvjeti gradnje stambene i stambeno poslovne građevine na površini stambene namjene (S)
+Tablica 1.d: Uvjeti gradnje prateće građevine na javnoj zelenoj površini vrt/odmorište (Z3c)
+B.          GRAFIČKI DIO - KARTOGRAFSKI PRIKAZI
+1.         Korištenje i namjena površina                                                   M 1:1000
+2.         Prometna, ulična i komunalna infrastrukturna mreža
+2.1.       Prometna i ulična mreža                                                         M 1:1000
+2.2.a.     Prometna i ulična mreža – uzdužni presjeci                       M 1:200/200, 1:2000/200
+2.2.b.     Prometna i ulična mreža – poprečni presjeci                                      M 1:200
+2.3.       Komunalna infrastrukturna mreža – elektroničke komunikacije                     M 1:1000
+2.4.       Komunalna infrastrukturna mreža –elektroenergetika                              M 1:1000
+2.5.       Komunalna infrastrukturna mreža - vodoopskrba                                   M 1:1000
+2.6.       Komunalna infrastrukturna mreža - odvodnja                                      M 1:1000
+2.7.       Komunalna infrastrukturna mreža - plinoopskrba                                  M 1:1000
+3.1.       Uvjeti korištenja, uređenja i zaštite površina                                  M 1:1000
+3.2.       Uvjeti korištenja, uređenja i zaštite površina
+           - zaštita i spašavanje i mjere posebne zaštite                                  M 1:1000
+4.         Način i uvjeti gradnje                                                          M 1:1000
+urbanistički studio rijeka d.o.o.                                                                     6
+[STRANICA 7]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                    08/16
+0.          DOKUMENTACIJA
+0.1.       IZVOD IZ SUDSKOG REGISTRA PRAVNE OSOBE KOJA OBAVLJA STRUČNE POSLOVE PROSTORNOG
+           UREĐENJA
+0.2.       SUGLASNOST MINISTARSTVA ZA OBAVLJANJE STRUČNIH POSLOVA PROSTORNOG UREĐENJA
+0.3.       IMENOVANJE ODGOVORNOG                     VODITELJA   IZRADE   NACRTA   PRIJEDLOGA   DOKUMENTA
+           PROSTORNOG UREĐENJA
+0.4.       IZJAVA ODGOVORNOG VODITELJA IZRADE NACRTA PRIJEDLOGA DOKUMENTA PROSTORNOG
+           UREĐENJA
+0.5.       RJEŠENJE O UPISU U IMENIK OVLAŠTENIH ARHITEKATA URBANISTA
+urbanistički studio rijeka d.o.o.                                                                        7
+[STRANICA 8]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo   08/16
+urbanistički studio rijeka d.o.o.                       8
+[STRANICA 9]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo   08/16
+urbanistički studio rijeka d.o.o.                       9
+[STRANICA 10]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo   08/16
+urbanistički studio rijeka d.o.o.                      10
+[STRANICA 11]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo   08/16
+urbanistički studio rijeka d.o.o.                      11
+[STRANICA 12]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo   08/16
+urbanistički studio rijeka d.o.o.                      12
+[STRANICA 13]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                                                  08/16
+                  urbanistički studio rijeka d.o.o.
+                  prostorno i urbanističko planiranje, projektiranje i zaštita okoliša
+                  rijeka, strossmayerova 3/ii, tel 051 374 007, 327 233, tel/fax 051 327 232, e-mail urb-studio-ri@ri.t-com.hr
+Na temelju članka 82. Zakona o prostornom uređenju („Narodne novine“ broj 153/13, 65/17), pravna
+osoba:
+URBANISTIČKI STUDIO RIJEKA d.o.o.
+prostorno i urbanističko planiranje, projektiranje i zaštita okoliša
+51000 Rijeka, Strossmayerova3/II,
+koja izrađuje prijedlog dokumenta prostornog uređenja:
+URBANISTIČKI PLAN UREĐENJA DIJELA PODRUČJA KRNJEVO
+BROJ ELABORATA:            08/16
+imenuje kao odgovornog voditelja izrade nacrta prijedloga dokumenta prostornog uređenja:
+TATJANU RAKOVAC, dipl.ing.arh.
+Ovlaštena arhitektica urbanistica
+BROJ OVLAŠTENJA: 468
+Imenovana je stekla strukovni naziv “OVLAŠTENA ARHITEKTICA URBANISTICA” sukladno rješenju Klasa:
+UP/I-034-02/16-02/511, Ur.broj. 505-04-16-09 od 25. travnja 2016., izdanom od strane Hrvatske komore
+arhitekata.
+Odgovorni voditelj je odgovoran za svaki dio nacrta prijedloga dokumenta prostornog uređenja, kao i da su
+propisane dijelove, odnosno sadržaj tog dokumenta izradili stručnjaci odgovarajućih struka. Odgovorni
+voditelj mora za svaki dio nacrta prijedloga dokumenta prostornog uređenja potvrditi svojim potpisom da
+je taj dio prijedloga izrađen u skladu sa Zakonom o prostornom uređenju („Narodne novine“ broj 153/13,
+65/17) i propisima donesenim na temelju tog Zakona.
+Rijeka, siječanj, 2017.
+                                                                                             Za Urbanistički studio Rijeka d.o.o.
+                                                                                                  direktor:
+                                                                                                 Tatjana Rakovac, dipl.ing.arh.
+urbanistički studio rijeka d.o.o.                                                                                                     13
+[STRANICA 14]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                                              08/16
+                  urbanistički studio rijeka d.o.o.
+                  prostorno i urbanističko planiranje, projektiranje i zaštita okoliša
+                  rijeka, strossmayerova 3/2   tel 051 374 007 327 233   tel/fax 051 327 232 e-mail urb-studio-ri@ri.t-com.hr
+IZJAVA
+ODGOVORNOG VODITELJA IZRADE
+NACRTA PRIJEDLOGA DOKUMENTA PROSTORNOG UREĐENJA
+Sukladno odredbi članka 83. Zakona o prostornom uređenju ( „Narodne novine“ broj 153/13, 65/17)
+odgovorni voditelj izrade nacrta prijedloga dokumenta prostornog uređenja:
+TATJANA RAKOVAC, dipl.ing.arh., ovlaštena arhitektica urbanistica, broj ovlaštenja: 468,
+zaposlena u pravnoj osobi: URBANISTIČKI STUDIO RIJEKA d.o.o., prostorno i urbanističko planiranje,
+projektiranje i zaštita okoliša, 51000 Rijeka, Strossmayerova 3/II, koja izrađuje nacrt prijedloga dokumenta
+prostornog uređenja:
+URBANISTIČKI PLAN UREĐENJA DIJELA PODRUČJA KRNJEVO
+BROJ ELABORATA:            08/16
+izjavljuje da je svaki dio nacrta prijedloga dokumenta prostornog uređenja izrađen u skladu sa Zakonom o
+prostornom uređenju (NN 153/13, 65/17) i propisima donesenim na temelju tog Zakona kao i da su
+propisane dijelove, odnosno sadržaj tog dokumenta izradili stručnjaci odgovarajućih struka. Isto potvrđuje
+svojim potpisom za svaki dio nacrta prijedloga dokumenta prostornog uređenja.
+Rijeka, srpanj, 2017.
+                                                                                  Odgovorni voditelj izrade nacrta prijedloga
+                                                                                  dokumenta prostornog uređenja:
+                                                                                  ____________________________________
+                                                                                     Tatjana Rakovac, dipl.ing.arh
+urbanistički studio rijeka d.o.o.                                                                                                 14
+[STRANICA 15]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo   08/16
+urbanistički studio rijeka d.o.o.                      15
+[STRANICA 16]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo   08/16
+urbanistički studio rijeka d.o.o.                      16
+[STRANICA 17]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                                                                    08/16
+A.          TEKSTUALNI DIO
+I.       OPĆE ODREDBE
+Donosi se Urbanistički plani uređenja dijela područja Krnjevo (u daljnjem tekstu: Plan).
+Plan je izradio Urbanistički studio Rijeka d.o.o. u koordinaciji s Gradom Rijeka, kao nositeljem izrade.
+Planom se utvrđuje detaljna namjena površina, režimi uređivanja prostora, način opremanja zemljišta
+komunalnom, prometnom i elektroničkom komunikacijskom infrastrukturom, uvjeti za izgradnju
+građevina, uvjeti za povezivanje željezničkog stajališta Krnjevo i poduzimanje drugih aktivnosti u prostoru
+te drugi elementi od važnosti za područje obuhvata Plana.
+         Granica obuhvata Plana ucrtana je u svim kartografskim prikazima.
+         Ukupna površina obuhvata Plana iznosi 3,22 ha.
+Plan iz članka 1. ove Odluke sastoji se od tekstualnog i grafičkog dijela te priloga kako slijedi:
+A)    TEKSTUALNI DIO
+      ODREDBE ZA PROVOĐENJE
+1.    Uvjeti određivanja i razgraničavanja površina javnih i drugih namjena ............................................ 19
+2.    Uvjeti smještaja građevina gospodarskih djelatnosti ........................................................................ 20
+2.1.     Smještaj građevine i uređenje građevne čestice ............................................................................... 20
+2.2.     Oblikovanje građevine ...................................................................................................................... 21
+3.       Uvjeti i način gradnje stambenih građevina ...................................................................................... 21
+3.1.     Smještaj i uređenje građevne čestice................................................................................................ 21
+3.2.     Oblikovanje građevine ...................................................................................................................... 22
+4.       Uvjeti uređenja odnosno gradnje, rekonstrukcije i opremanja prometne,                                                       elektroničke
+         komunikacijske i komunalne mreže s pripadajućim objektima i površinama .................................... 22
+4.1. Uvjeti gradnje prometne mreže ........................................................................................................ 23
+4.1.1. Javna parkirališta i garaže.................................................................................................................. 23
+4.1.2. Smještaj vozila na građevnoj čestici .................................................................................................. 23
+4.1.3. Pješačke površine .............................................................................................................................. 24
+4.2.     Uvjeti gradnje elektroničke komunikacijske mreže ........................................................................... 25
+4.3. Uvjeti gradnje komunalne infrastrukturne mreže ............................................................................. 25
+4.3.1. Vodoopskrba ..................................................................................................................................... 25
+4.3.2. Odvodnja otpadnih voda ................................................................................................................... 26
+4.3.2.1. Odvodnja sanitarnih otpadnih voda ............................................................................................. 26
+4.3.2.2. Odvodnja oborinskih voda ........................................................................................................... 26
+4.3.3. Elektroenergetika .............................................................................................................................. 26
+4.3.4. Javna rasvjeta .................................................................................................................................... 27
+4.3.5. Opskrba plinom ................................................................................................................................. 27
+5.     Uvjeti uređenja javnih i zaštitnih zelenih površina ............................................................................ 27
+6.     Mjere zaštite prirodnih i kulturno-povijesnih cjelina i građevina i ambijentalnih vrijednosti............ 30
+7.     Gospodarenje otpadom .................................................................................................................... 30
+urbanistički studio rijeka d.o.o.                                                                                                                         17
+[STRANICA 18]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                                                                      08/16
+8.        Mjere sprječavanja nepovoljna utjecaja na okoliš............................................................................. 31
+8.1.      Mjere zaštite zraka ............................................................................................................................ 31
+8.2.      Mjere zaštite voda............................................................................................................................. 31
+8.3.      Mjere zaštite tla ................................................................................................................................ 31
+8.4.      Mjere zaštite od buke ....................................................................................................................... 32
+8.5.      Mjere zaštite od svjetlosnog onečišćenja.......................................................................................... 32
+8.6.      Mjere zaštite od elektromagnetskog zračenja .................................................................................. 32
+8.7. Mjere posebne zaštite....................................................................................................................... 32
+8.7.1. Mjere zaštite od požara .................................................................................................................... 33
+8.7.2. Mjere zaštite od potresa ................................................................................................................... 34
+8.7.3. Mjere sklanjanja ljudi ........................................................................................................................ 34
+9.     Mjere provedbe plana....................................................................................................................... 34
+9.1.      Uvjeti povezivanja sa željezničkim stajalištem Krnjevo ..................................................................... 35
+B)          GRAFIČKI DIO - KARTOGRAFSKI PRIKAZI
+1.          Korištenje i namjena površina                                                                                                M 1:1000
+2.          Prometna, ulična i komunalna infrastrukturna mreža
+2.1.        Prometna i ulična mreža                                                                                             M 1:1000
+2.2.a.      Prometna i ulična mreža – uzdužni presjeci                                                           M 1:200/200, 1:2000/200
+2.2.b.      Prometna i ulična mreža – poprečni presjeci                                                                          M 1:200
+2.3.        Komunalna infrastrukturna mreža - elektroničke komunikacije                                                         M 1:1000
+2.4.        Komunalna infrastrukturna mreža - elektroenergetika                                                                 M 1:1000
+2.5.        Komunalna infrastrukturna mreža - vodoopskrba                                                                       M 1:1000
+2.6.        Komunalna infrastrukturna mreža - odvodnja                                                                          M 1:1000
+2.7.        Komunalna infrastrukturna mreža - plinoopskrba                                                                      M 1:1000
+3.1.        Uvjeti korištenja, uređenja i zaštite površina                                                                      M 1:1000
+3.2.        Uvjeti korištenja, uređenja i zaštite površina
+            - zaštita i spašavanje i mjere posebne zaštite                                                                               M 1:1000
+4.          Način i uvjeti gradnje                                                                                                       M 1:1000
+C.        PRILOZI PLANA
+     I.     OBRAZLOŽENJE PLANA
+  II.       POPIS SEKTORSKIH STRATEGIJA, PLANOVA, STUDIJA I DRUGIH DOKUMENATA PROPISANIH
+            POSEBNIM ZAKONIMA U SKLADU S KOJIMA SE UTVRĐUJU ZAHTJEVI ZA IZRADU PLANA
+ III.       OPIS SEKTORSKIH DOKUMENATA I PROPISA KOJE JE BILO POTREBNO POŠTIVATI U IZRADI PLANA
+ IV.        ZAHTJEVI JAVNOPRAVNIH TIJELA IZ ČLANKA 90. ZAKONA
+  V.        SAŽETAK ZA JAVNOST
+ VI.        IZVJEŠĆE O JAVNOJ RASPRAVI
+VII.        EVIDENCIJA POSTUPKA IZRADE I DONOŠENJA PLANA
+VIII.       SUGLASNOST MINISTARSTVA IZ ČLANKA 108. ZAKONA
+urbanistički studio rijeka d.o.o.                                                                                                                           18
+[STRANICA 19]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                  08/16
+II.      ODREDBE ZA PROVOĐENJE
+1.       Uvjeti određivanja i razgraničavanja površina javnih i drugih namjena
+      Područje obuhvata Plana uključuje potez urbaniteta Liburnijske ulice, koji je urbanistički naglašen
+potezom planiranih građevina, pretežito poslovne namjene, potencijalno različitih funkcija i sadržaja te
+javnim pješačkim i zelenim površinama koje se planiraju uz Liburnijsku ulicu.
+      Namjena površina na području obuhvata Plana prikazana je kartografskim prikazom broj 1.
+      Namjena površina iz stavka 2. ovoga članka utvrđena je sukladno uvjetima uređenja i korištenja
+prostora propisanih ovom Odlukom.
+Namjena površina na području obuhvata plana određuje se kako slijedi:
+     - Stambena namjena (S),
+     - Mješovita namjena - pretežito poslovna namjena (M2),
+     - Poslovna namjena - pretežito trgovačka namjena (K2),
+     - Javne zelene površine – odmorište/vrt (Z3),
+     - Zaštitne zelene površine (Z),
+     - Prometne površine:
+        a) glavna gradska ulica (GU I.)
+        b) ostala ulica (U1)
+        c) pješački put (PP1)
+        d) glavna pješačka staza (PP2)
+        e) ostale pješačke staze (PP3).
+      Na području namjene „Stambena namjena“ oznake S dozvoljava se gradnja stambene i stambeno
+poslovne građevine.
+      Unutar građevina na području namjene iz stavka 1. ovoga članka mogu se smjestiti prostori za
+obavljanje javne i društvene djelatnosti koji uključuju višenamjensku dvoranu, prostor mjesne samouprave,
+klubove, sadržaje kulturne namjene kao galerija, knjižnica, čitaonica, sadržaje sporta i rekreacije, dok
+prostori za obavljanje poslovne djelatnosti uključuju trgovačke, uslužne i druge djelatnosti kompatibilne
+stanovanju.
+      Na području namjene „Mješovita namjena-pretežito poslovna namjena“ oznake M2, dozvoljava se
+gradnja i rekonstrukcija građevine stambeno-poslovne, poslovno-stambene i poslovne namjene.
+      Pod poslovnom namjenom podrazumijevaju se uredske, trgovačke, uslužne, ugostiteljsko turističke
+(hotel i slično), medicinske, djelatnosti sporta i rekreacije i druge poslovne djelatnosti koje količinom
+prometa, bukom i štetnim imisijama u zrak, vodu i tlo neće narušiti kvalitetu stanovanja, rada i okoliša.
+      Na gradnju i uređenje hotela primjenjuju se odredbe koje se odnose na gradnju poslovno-stambene
+građevine, osim odredbi koje se odnose na omjer poslovne i stambene namjene unutar građevine određen
+Tablicom 1.b koja se nalazi u privitku i čini sastavni dio ove Odluke.
+Na području namjene „Poslovna namjena - pretežito trgovačka namjena“ oznake K2, dozvoljava se gradnja
+i rekonstrukcija građevine za trgovačku djelatnost i prateće poslovne djelatnosti: uslužne, uredske,
+ugostiteljsko-turističke i druge djelatnosti.
+urbanistički studio rijeka d.o.o.                                                                      19
+[STRANICA 20]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                         08/16
+      Na području namjene „Javna zelena površina – odmorište/vrt oznake Z3 dozvoljava se uređenje
+javne zelene površine namijenjene odmoru građana i dječjeg igrališta.
+      Javne zelene površine (Z3) se planiraju kao:
+      - odmorište/vrt (Z3a),
+      - odmorište (Z3b),
+      - odmorište/vrt s pratećom građevinom (Z3c) i
+      - odmorište/vrt s postojećim građevinama stambene namjene (Z3d).
+      Na odmorištu/vrtu s pratećom građevinom oznake Z3c, u sklopu prateće građevine, planiraju se
+poslovni sadržaji.
+Na području namjene „Zaštitne zelene površine“ oznake Z, dozvoljava se uređenje zelene površine unutar
+koje je moguće urediti površinu za istrčavanje pasa ili sličan sadržaj.
+      Na području namjene „Prometna površina“ dozvoljava se gradnja i rekonstrukcija prometnih
+površina i građevina.
+      Prometne površine te ostale infrastrukturne građevine mogu se, osim na području namjene iz stavka
+1. ovoga članka, graditi i rekonstruirati i na površinama ostalih namjena sukladno uvjetima utvrđenim ovom
+Odlukom.
+2.       Uvjeti smještaja građevina gospodarskih djelatnosti
+2.1.     Smještaj građevine i uređenje građevne čestice
+Smještaj poslovne građevine – pretežito trgovačke građevine na području namjene oznake K2 određen je
+kartografskim prikazom broj 4., Tablicom 1.a koja se nalazi u privitku i čini sastavni dio ove Odluke te
+sljedećim uvjetima:
+       - najmanja dozvoljena udaljenost glavnog ulaza od regulacijskog pravca prema glavnoj pješačkoj
+         stazi (PP2) iznosi 2,0 m,
+       - ispred građevnog pravca dozvoljeno je graditi konzolni prepust etaže, duž najviše 20% dužine
+         pripadajućeg pročelja, slobodnog profila najmanje 5,0 m mjereno od kote konačno uređene
+         površine i na najmanjoj udaljenosti 3,0 m od regulacijskog pravca,
+       - ispred građevnog pravca, u razini prizemlja, dozvoljeno je graditi natkriveni i/ili bočno zatvoreni
+         glavni ulaz u građevinu na najviše 20% dužine pripadajućeg pročelja,
+       - aktivni sadržaji (prodajni prostori, ugostiteljski sadržaji, komunikacije i slično) obvezni su u sklopu
+         etaže građevine koja se gradi približno u razini nogostupa glavne gradske ulice oznake GU I., duž
+         najmanje 40% pročelja na građevnom pravcu prema toj ulici,
+       - prostor za obavljanje poslovne, servisne, pomoćne i druge djelatnosti (osim ugostiteljske
+         djelatnosti), obvezno se organizira unutar građevine, a prema javnoj površini treba biti zatvoren
+         (zidom, ostakljenim fasadnim elementima, rolo rešetkastim vratima i slično),
+       - ulazni plato potrebno je urediti kao pješačku i/ili zelenu površinu približno u razini glavne pješačke
+         staze (PP2), odmorišta (Z3b) i/ili nogostupa glavne gradske ulice (GU I),
+         - na površini građevne čestice potrebno je izgraditi vanjsko stubište koje je otvoreno za javno
+           korištenje,
+         - najveća dozvoljena visina potpornog zida iznosi 1,50 m, dok izuzetno, zbog funkcionalnih razloga
+           može iznositi do 2,0 m, a koja se mjeri od kote konačno uređenog terena.
+urbanistički studio rijeka d.o.o.                                                                             20
+[STRANICA 21]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                     08/16
+      Smještaj stambeno-poslovne, poslovno-stambene i poslovne građevine na području namjene
+oznake M2 određen je kartografskim prikazom broj 1., Tablicom 1.b te sljedećim uvjetima:
+      - građevinu treba koncipirati na način da se valorizira položaj uglovnice i kvalitetna vizura na more,
+          što treba biti orijentacija dijela prodajnih i komunikacijskih prostora,
+      - u prizemlju poslovno-stambene, stambeno-poslovne i poslovne građevine nije dozvoljena
+          stambena namjena,
+      Najveća dozvoljena visina potpornog zida određena je člankom 14. stavkom 1. podstavkom 8. ove
+Odluke.
+      Građevna čestica na području namjene iz stavka 1. ovoga članka uređuje se sukladno članku 14.
+stavku 1. podstavcima 4. i 5. ove Odluke.
+Građevna čestica na području namjene iz članaka 14. i 15. ove Odluke može imati više kolnih i pješačkih
+prilaza na javnu prometnu površinu te istu nije dozvoljeno ograditi.
+2.2.     Oblikovanje građevine
+       Poslovna-pretežito trgovačka građevina na području namjene oznake K2 oblikuje se prema sljedećim
+uvjetima:
+       - građevinu je potrebno oblikovati u slogu suvremene arhitekture uz korištenje kvalitetnih
+          materijala i izvedbi, morfološki, koloristički i vizualno uklopljenu u potez urbaniteta uz glavnu
+          gradsku ulicu oznake GU I. na području Krnjevo te u pejzaž i vizure obalnog prostora grada,
+       - građevina s pripadajućom garažom može se graditi kao jedan ili više kompozicijski usklađenih
+          volumena, odnosno, kao složena građevina koju čini sklop više međusobno funkcionalno
+          povezanih građevina,
+       - krov dijela građevine koji je u istoj razini, ispod razine ili je do 2,0 m iznad nogostupa glavne
+          gradske ulice, potrebno je izvesti kao prohodnu pješačku ili kao zelenu površinu,
+       - na pročeljima zgrada, a najviše 1,0 m ispred građevnog pravca i na pogodnom dijelu krova koji je
+          najmanje 3,0 m iznad razine nogostupa, dozvoljeno je prema pripadajućim tehničkim zahtjevima,
+          postavljanje sunčanih kolektora, fotonaponskih panela, konstrukcija za zaštitu od sunca te
+          rasvjetne, dimne, ventilacijske i slične konstrukcije,
+       - postavljanje antena, klima uređaja i drugih sličnih naprava i uređaja nije dozvoljeno, osim na
+          krovu građevine ili za to predviđenom i posebno oblikovanom dijelu pročelja na način da uređaji
+          budu maskirani transparentnom konstrukcijom.
+       Stambeno-poslovna, poslovno-stambena i poslovna građevina na području namjene oznake M2
+oblikuje se prema uvjetima iz stavka 1. ovoga članka.
+3.       Uvjeti i način gradnje stambenih građevina
+3.1.     Smještaj i uređenje građevne čestice
+     Smještaj i uređenje stambene i stambeno poslovne građevine na području namjene oznake S
+određeni su kartografskim prikazom broj 4., Tablicom 1.c koja se nalazi u privitku i čini sastavni dio ove
+Odluke te sljedećim uvjetima:
+     - građevinu treba koncipirati na način da se valorizira posebnost smještaja i vizure, orijentacijom
+         pretežitog dijela stambenih prostora na more,
+urbanistički studio rijeka d.o.o.                                                                         21
+[STRANICA 22]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                       08/16
+     - višestambena građevina s pripadajućom garažom može se graditi kao jedan ili kao više
+        kompozicijski usklađenih volumena, odnosno kao složena građevina koju čini sklop više
+        međusobno funkcionalno povezanih građevina,
+     - ispred građevnog pravca, na udaljenosti najmanje 4,0 m od granice građevne čestice, dozvoljeno
+        je graditi natkriveni ulaz u zgradu i balkon.
+     Najveća dozvoljena visina potpornog zida određena je člankom 14. stavkom 1. podstavkom 8. ove
+Odluke.
+     Građevna čestica na području namjene iz stavka 1. ovoga članka uređuje se sukladno članku 16. ove
+Odluke.
+3.2.     Oblikovanje građevine
+Stambena i stambeno poslovna građevina na području namjene oznake S oblikuje se prema sljedećim
+uvjetima:
+      - pri oblikovanju građevine potrebno je primijeniti suvremeni arhitektonski izraz, oblikovno
+          prilagođen mediteranskom podneblju, uz korištenje kvalitetnih materijala i izvedbi, morfološki,
+          koloristički i vizualno uklopljenu u potez urbaniteta uz glavnu gradsku ulicu oznake GU I. te u
+          pejzaž i vizure obalnog prostora grada,
+      - sunčane kolektore i fotonaponske panele dozvoljeno je postaviti na, za to pogodnom, dijelu krova
+          koji je najmanje 3,0 m iznad razine nogostupa ostale ulice oznake U1,
+      - postavljanje antena, klima uređaja i drugih sličnih naprava i uređaja nije dozvoljeno, osim na
+          krovu građevine ili za to predviđenom i posebno oblikovanom dijelu pročelja na način da uređaji
+          budu maskirani transparentnom konstrukcijom.
+4.       Uvjeti uređenja odnosno gradnje, rekonstrukcije i opremanja prometne, elektroničke komunikacijske
+         i komunalne mreže s pripadajućim objektima i površinama
+      Površina glavne gradske ulice oznake GU I. obuhvaća dijelove Liburnijske ulice, južni nogostup s
+drvoredom i stajalište javnog gradskog prijevoza (BUS).
+      Površina ostale ulice oznake U1 namijenjena je izgradnji spojne ulice od postojećeg raskrižja na
+Liburnijskoj ulici do postojeće Ulice Mirka Čurbega, uključujući i vodove elektroničke komunikacijske i
+komunalne infrastrukture.
+      Pješački put oznake PP1 je dio postojeće Ulice Giordana Smolikara, stubama povezan na nogostup
+Liburnijske ulice, koji je namijenjen pješačkom prometu, a u južnom dijelu, i prilazu interventnih vozila.
+      Glavna pješačka staza oznake PP2 namijenjena je uređenju javne pješačke površine, šetnice s
+drvoredom i parternim zelenim površinama.
+       Površina iz stavka 4. ovoga članka planira se kao proširenje nogostupa Liburnijske ulice, od stajališta
+javnog gradskog prijevoza (BUS) do javne zelene površine – odmorišta oznake Z3b.
+      Ostale pješačke staze oznake PP3 planiraju se graditi i rekonstruirati radi međusobnog pješačkog
+povezivanja sadržaja i povezivanja na prostore u okruženju.
+       Trase elektroničke komunikacijske mreže, mreže javne vodoopskrbe i javne odvodnje,
+elektroenergetske mreže, javne rasvjete i mreže plinoopskrbe su načelne, a točan položaj će se utvrdit
+projektnom dokumentacijom u skladu s odredbama ove Odluke i kartografskim prikazima od broja 2.1. do
+broja 2.7.
+urbanistički studio rijeka d.o.o.                                                                           22
+[STRANICA 23]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                       08/16
+      Elektroničke komunikacijske građevine i uređaji te građevine i uređaji za mrežu javne vodoopskrbe i
+javne odvodnje, elektroenergetsku mrežu, javnu rasvjetu i mrežu plinoopskrbe moraju imati osiguranu
+površinu za redovito korištenje građevine i uređaja te neposredan pristup na javno-prometnu površinu.
+4.1.     Uvjeti gradnje prometne mreže
+      Površine za gradnju i rekonstrukciju prometnih površina i građevina na području obuhvata Plana
+prikazane su kartografskim prikazima broj 2.1., 2.2.a i 2.2.b.
+      Unutar označene prometne površine predviđena je gradnja i rekonstrukcija profila prometnice s
+elementima poprečnog presjeka.
+      Izgradnjom ostale ulice oznake U1 potrebno je ostvariti pješačku i kolnu povezanost postojećih
+gradskih ulica.
+      U sklopu ostale ulice oznake U1 potrebno je izgraditi ugibališta za zaustavljanje osobnih i taxi-vozila.
+Tehnički elementi za gradnju i rekonstrukciju prometne mreže utvrđuju se kako slijedi:
+      - za rekonstrukciju glavne gradske ulice oznake GU I. :
+          a) najmanja širina pješačkog nogostupa iznosi ukupno 2,50 m, a širina rubne zelene površine
+             postojećeg visokog zelenila iznosi 1,50 m,
+          b) postojeći drvored na nogostupu ulice čuva se i uređuje sukladno člancima 50. i 51. ove Odluke,
+          c) zadržava se postojeći uzdužni nagib prometnice (do 5%),
+          d) poprečni nagib proširenog dijela ulice usklađuje se s nagibom postojeće površine ulice (do
+             2,50% u pravcu i do 4,0% u krivini),
+          e) visina slobodnog prometnog profila iznosi 4,50 m.
+      - za gradnju ostale ulice oznake U1:
+          a) najmanja širina prometnog traka iznosi 3,0 m, a trake za lijevo skretanje 2,75 m,
+          b) najmanja širina pješačkog nogostupa iznosi 1,60 m i izvodi se obostrano,
+          c) najveći uzdužni nagib iznosi 12%,
+          d) poprečni nagib iznosi od 2,50% (u pravcu) do 4,0% (u krivini),
+          e) visina prometnog profila iznosi 4,50 m,
+          f) građenje treba provesti temeljem rezultata obveznog geološkog ispitivanja tla,
+          g) kolni priključci građevnih čestica planiraju se preko nogostupa ostale ulice oznake U1, koji se
+             na tim mjestima izvodi u razini kolnika,
+          h) završnu plohu odvojka ostale ulice oznake U1 treba obraditi granitnom kockom ili sličnom
+             obradom.
+Stajalište javnog gradskog prijevoza planirano je na površini glavne ulice oznake GU I.
+4.1.1. Javna parkirališta i garaže
+Na području obuhvata Plana ne planira se uređenje javnih parkirališta ni garaža.
+4.1.2. Smještaj vozila na građevnoj čestici
+     Parkirališna/garažna mjesta moraju se osigurati u sklopu svake građevne čestice, a njihov broj se
+određuje na sljedeći način:
+urbanistički studio rijeka d.o.o.                                                                           23
+[STRANICA 24]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                     08/16
+       - s obzirom na površinu stana:
+          a) za stan do 60 m2 neto površine potrebno je osigurati najmanje jedno parkirališno/garažno
+             mjesto,
+          b) za stan neto površine veće od 60 m2 do 100 m2 potrebno je osigurati najmanje dva
+             parkirališna/garažna mjesta,
+          c) za stan neto površine veće od 100 m2 potrebno je osigurati najmanje tri parkirališna/garažna
+             mjesta,
+       - s obzirom na vrstu djelatnosti:
+          a) za trgovačku djelatnost općeg tipa, na 25 m2 bruto razvijene površine, potrebno je osigurati
+             jedno parkirališno mjesto, a za trgovačku djelatnost specijaliziranog tipa, na 35 m2 bruto
+             razvijene površine, potrebno je osigurati jedno parkirališno mjesto,
+          b) za zanatsku i uslužnu djelatnost, na 35 m2 bruto razvijene površine, potrebno je osigurati
+             jedno parkirališno mjesto,
+          c) za ugostiteljsku djelatnost, na četiri sjedeća mjesta u ugostiteljskom objektu (hotel, motel,
+             pansion i slično), na tri do šest osoba (posjetitelja/zaposlenih), potrebno je osigurati jedno
+             parkirališno mjesto,
+          d) za uredsku djelatnost, na 30 m2 bruto razvijene površine, potrebno je osigurati jedno
+             parkirališno mjesto.
+       Potreban broj parkirališnih/garažnih mjesta za druge djelatnosti određuje se sukladno članku 156.
+Odluke o donošenju Generalnog urbanističkog plana grada Rijeke („Službene novine Primorsko-goranske
+županije“ broj 7/07 i 14/13 i „Službene novine Grada Rijeke“ broj 8/14 i 3/17) - u daljnjem tekstu: GUP.
+       Otvoreno parkiralište potrebno je ozeleniti sadnjom stablašica na način da se zasadi najmanje jedno
+stablo na četiri parkirališna mjesta.
+4.1.3. Pješačke površine
+       Pješačke površine potrebno je izvesti s primjerenom završnom obradom hodne površine te s javnom
+rasvjetom.
+       Duž poteza koji je označen kartografskim prikazom broj 3.1. potrebno je ostvariti pješački prolaz bez
+stuba.
+      Pri rekonstrukciji pješačkog puta oznake PP1 potrebno je ostvariti širinu puta od najmanje 3,0 m, a
+na novoj dionici, potrebno je ostvariti širinu od najmanje 5,50 m kao i uzdužni nagib najviše 12 %.
+      Pješačka površina kojom se planira vatrogasni pristup gradi se na način da poprečni nagib iznosi od
+2,50% (u pravcu) do 4,0% (u krivini), a visina prometnog profila iznosi 4,50 m.
+       Unutar glavne pješačke staze oznake PP2 potrebno je ostvariti slobodnu širinu pješačkog prolaza od
+najmanje 2,0 m i uzdužni nagib najviše 5%.
+       Popločenu površinu glavne pješačke staze iz stavka 1. ovoga članka potrebno je oblikovno i
+nivelacijski uskladiti s pješačkim površinama odmorišta oznake Z3b i s površinom ulaznog platoa građevine
+koja se planira graditi na području poslovne – pretežito trgovačke namjene oznake K2.
+       Usklađivanje površina iz stavka 2. ovoga članka potrebno je urediti prema osnovnim nivelacijskim
+kotama i unutar površine označene u kartografskom prikazu broj 3.1.
+       Glavna pješačka staza spaja se na nogostup glavne gradske ulice oznake GU I. u istoj razini, spojnim
+stazama koje su širine najmanje 3,0 m.
+urbanistički studio rijeka d.o.o.                                                                         24
+[STRANICA 25]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                      08/16
+        Duž glavne pješačke staze mora se posaditi drvored, osim na dionici staze koja je označena
+kartografskim prikazom broj 3.1., gdje je potrebno ostvariti spojeve pješačkih veza i prilaz za vatrogasno
+vozilo.
+        Izbor vrsta stablašica određuje se sukladno članku 44. stavku 1. ove Odluke.
+        Izvan površine kojom se osigurava prilaz za vatrogasno vozilo, dozvoljeno je postaviti fontanu,
+zdenac, spomenik i/ili kip i sličnu likovnu opremu prostora.
+Širina ostale pješačke staze oznake PP3 iznosi najmanje 1,60 m, a optimalan poprečni nagib iznosi 1-2%.
+4.2.     Uvjeti gradnje elektroničke komunikacijske mreže
+       Trase postojeće i planirane elektroničko komunikacijske infrastrukture prikazane su kartografskim
+prikazom broj 2.3.
+       Gradnja i rekonstrukcija elektroničke komunikacijske mreže – elektroničke komunikacijske
+infrastrukture i druge povezane opreme planira se podzemno uz ugradnju dodatnih cijevi za buduće
+potrebe.
+       Elektronička komunikacijska infrastruktura planira se graditi kao distributivna kabelska kanalizacija,
+koristeći cijevi od PEHD ili PVC materijala.
+      Opremu za distribuciju signala elektroničkih komunikacija planirano je smjestiti unutar vanjskih
+montažnih ormarića - samostojećih uličnih kabineta.
+      Elementi elektroničke komunikacijske infrastrukture i povezane opreme (javne telefonske govornice,
+ormari za smještaj komutacijske opreme, priključne točke, montažni betonski zdenci i slično) planiraju se
+postavljati na javne zelene i pješačke površine.
+      Uređaj samostojećeg uličnog kabineta i ostale opreme potrebno je postaviti na način da se
+postavljanjem ne ometa kolni i pješački promet te da se ne smanjuju širine pješačkih staza ispod najmanje
+dozvoljenih dimenzija.
+4.3.     Uvjeti gradnje komunalne infrastrukturne mreže
+4.3.1. Vodoopskrba
+         Trase postojeće i planirane vodoopskrbne mreže prikazane su na kartografskom prikazu broj 2.5.
+         Gradnja, rekonstrukcija i opremanje mreže za opskrbu pitkom vodom planira se:
+-        prelaganjem postojećeg opskrbnog cjevovoda i izgradnjom novog cjevovoda u planiranoj ulici ostala
+         ulica oznake U1 - spoj glavne gradske ulice oznake GU I. i Ulice Mirka Čurbega,
+-        prelaganjem postojećeg transportnog cjevovoda čelik DN 450 mm u ulicu iz podstavka 1. ovoga
+         stavka.
+         Trase novih cjevovoda grade se na javnim površinama (u trupu ceste ili pješačkoj površini).
+         Mreža novih i rekonstruiranih cjevovoda mora biti izvedena nepropusno, najmanjeg profila cijevi DN
+100.
+Hidrante je dozvoljeno postavljati unutar zelene površine ili uz vanjski rub nogostupa na razmaku manjem
+od 150,0 m.
+urbanistički studio rijeka d.o.o.                                                                          25
+[STRANICA 26]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                        08/16
+4.3.2. Odvodnja otpadnih voda
+       Trase postojeće i planirane mreže odvodnje otpadnih voda prikazane su na kartografskom prikazu
+broj 2.6.
+       Postojeći kolektor mješovitog sustava odvodnje zadržava se i prelaže u planiranu ostalu ulicu oznake
+U1 - spoj glavne gradske ulice oznake GU I. i Ulice Mirka Čurbega, a na isti nije dozvoljeno spajanje novih
+korisnika.
+       Mrežu odvodnje otpadnih voda potrebno je voditi javnim površinama, a samo iznimno, gdje to
+uvjetuje konfiguracija terena, drugim površinama.
+4.3.2.1. Odvodnja sanitarnih otpadnih voda
+       Sanitarne otpadne vode potrebno je, sekundarnom uličnom kanalizacijskom mrežom, odvoditi u
+Centralni uređaj za pročišćavanje otpadnih voda.
+       Postojeći transportni kolektor (podsustav Kantrida - DN800) zajedno sa signalnim kabelom potrebno
+je preložiti u planiranu ostalu ulicu oznake U1 - spoj glavne gradske ulice oznake GU I. i Ulice Mirka Čurbega.
+       Ostale kolektore odvodnje sanitarnih otpadnih voda dozvoljeno je do realizacije zahvata planiranih
+na mreži odvodnje sanitarnih otpadnih voda spajati na postojeću kanalizacijsku mrežu, a nakon realizacije
+planiranih zahvata na kanalizacijskoj mreži iste je potrebno spajati na kolektor iz stavka 2. ovoga članka.
+       Sanitarne otpadne vode s privatnih građevnih čestica potrebno je odvoditi gravitacijski, a gdje to
+zbog konfiguracije terena nije moguće, potrebno je predvidjeti ugradnju internih crpnih stanica.
+4.3.2.2. Odvodnja oborinskih voda
+      U planiranoj ostaloj ulici oznake U1 potrebno je izgraditi mrežu oborinske kanalizacije.
+      Oborinske otpadne vode s prometnih površina potrebno je rješavati lokalno, upuštanjem voda u
+teren putem retencijskih i upojnih građevina.
+      Oborinske vode s privatnih građevnih čestica potrebno je zbrinjavati lokalno, na samim česticama
+preko upojnih građevina.
+4.3.3. Elektroenergetika
+      Trase postojeće i planirane elektroenergetske mreže prikazane su na kartografskom prikazu broj 2.4.
+      Za sve zahvate u zoni trase postojeće srednjenaponske mreže 35 i 10(20) kV naponskog nivoa
+izvedene podzemnim kabelima, potrebno je ishoditi uvjete, odnosno suglasnost nadležne
+elektrodistribucije.
+      Dio vodova 35 i 10(20) kV naponskog nivoa koji prolaze kroz područje planirane mješovite – pretežito
+poslovne namjene oznake M2 predviđaju se napustiti.
+      Prije napuštanja vodova iz stavka 3. ovoga članka potrebno je izgraditi nove vodove koji će zamijeniti
+iste.
+      Vodovi 35 i 10(20) kV naponskog nivoa planiraju se graditi isključivo podzemnim kabelima, po
+trasama prikazanim u grafičkom dijelu Plana, sukladno mikrolokacijama trafostanica.
+      Moguća odstupanja trasa potrebno je obrazložiti projektnom dokumentacijom.
+      Trase niskonaponske mreže izvodit će se isključivo podzemnim kabelskim vodovima koji će se
+odrediti projektnom dokumentacijom.
+urbanistički studio rijeka d.o.o.                                                                            26
+[STRANICA 27]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                         08/16
+       Planirana trafostanica 10(20)/0,4 kV gradit će se u sklopu nove građevine poslovne - pretežito
+trgovačke namjene oznake K2 i građevine mješovite - pretežito poslovne namjene oznake M2 te u sklopu
+višestambene građevine oznake S, samo ako se napajanje iste ne može osigurati iz druge trafostanice zbog
+velike priključne snage.
+       Investitor je dužan s nadležnom elektrodistribucijom, u fazi izrade projektne dokumentacije,
+usuglasiti mikrolokaciju, potreban prostor i kapacitet trafostanica unutar građevina.
+       U slučaju formiranja zasebne građevne čestice planirana je mogućnost gradnje trafostanice
+10(20)/0,4 kV kao samostojeće građevine na način da trafostanica bude minimalno udaljena 1,0 m od
+granice građevne čestice i 2,0 m od kolnika.
+4.3.4. Javna rasvjeta
+       Ulice, pješačke i javne zelene površine potrebno je opremiti javnom rasvjetom.
+       Napajanje i upravljanje, tip stupova i drugih rasvjetnih tijela te njihov razmještaj u prostoru, sukladno
+razini osvijetljenosti, određeno je člankom 46. stavkom 1. podstavkom 9. i člankom 63. ove Odluke, a ostalo
+je potrebno definirati projektnom dokumentacijom.
+4.3.5. Opskrba plinom
+      Trase planirane plinoopskrbne mreže prikazane su na kartografskom prikazu broj 2.7.
+      Srednjetlačna mreža plinovoda polaže se u sklopu površina osnovne mreže prometnica.
+      Distribucija unutar područja planira se izvesti niskotlačnim, a u konačnici srednjetlačnim ST
+plinovodom.
+       Distribucijske plinovode potrebno je polagati podzemno u sklopu površina prometnice, u pješčanoj
+posteljici na minimalnoj dubini od 0,80 m i razmaka 1,0 m od ostalih komunalnih instalacija.
+       Plinovodi se iznimno mogu polagati kroz zonu javnih zelenih površina.
+       U pojasu širokom 2,0 m od osi razvodnog plinovoda zabranjena je sadnja visokog zelenila (drvoredi).
+       Priključke plinske mreže do novoplaniranih građevina potrebno je graditi podzemno.
+       Priključne regulacijske ormariće, u skladu s mogućnostima, potrebno je izvesti na granici građevinske
+čestice.
+5.       Uvjeti uređenja javnih i zaštitnih zelenih površina
+       Javne zelene površine-odmorište/vrt i zaštitne zelene površine prikazane su na kartografskom
+prikazu broj 1., 3.1. i 4.
+       Javne zelene površine-odmorište/vrt moraju se graditi i uređivati bez arhitektonsko- urbanističkih
+barijera.
+      Prilikom uređenja javne zelene površine-odmorište/vrt potrebno je pretežito koristiti vrste koje
+uspijevaju u submediteranskom podneblju, osim vrsta koje u pojedinim godišnjim dobima mogu štetno
+djelovati na zdravlje ljudi.
+urbanistički studio rijeka d.o.o.                                                                             27
+[STRANICA 28]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                           08/16
+        U sklopu javne zelene površine-odmorište/vrt nisu dozvoljeni sadržaji i programi koji bukom,
+zauzećem prostora i načinom funkcioniranja ometaju osnovnu funkciju prostora, a dozvoljeni su sadržaji i
+programi na otvorenom kojima je područje djelovanja priroda, zdrav život i zaštita okoliša.
+        Komunalne građevine, uključujući trafostanicu, kao i elemente urbane opreme (telefonske
+govornice, city-light i slično), potrebno je smjestiti podzemno ili rubno prema javnoj prometnoj površini
+        Privremene montažne konstrukcije moguće je postavljati radi odvijanja manifestacija.
+        Javnu zelenu površinu-odmorište/vrt potrebno je strukturirati terasasto i, novom konfiguracijom
+terena, uskladiti s rubnim prostorima te povezati u istoj razini na okolne pješačke površine, staze i nogostup
+glavne gradske ulice oznake GU I.
+        Potporne zidove dozvoljeno je graditi od betona ili kamena, visine do 1,50 m od kote uređene
+površine, a potporni zid uz nogostup glavne gradske ulice oznake GU I., postojeća stubišta i slično, samo
+iznimno mogu biti veće visine.
+        Preporuča se obrada površine odmorišta, platoa i pješačkih staza zastorom od drobljenog kamena
+(rizle) s vodopropusnom strukturom za stabilizaciju (kao „nidagravel“), a obrada površine glavne šetnice ili
+staze kamenim ili betonskim pločama položenim na vodopropusnu podlogu.
+        Javnu zelenu površinu-odmorište/vrt nije dozvoljeno ograđivati.
+Za uređenje javne zelene površine - odmorište/vrt oznake Z3a utvrđuju se sljedeći uvjeti:
+      - planirano je uređenje zelene površine namijenjene odmoru, urbanom vrtlarenju (povrtnjak,
+         voćnjak, cvijetnjak i slično) i rekreaciji (dječje igralište, rekreacijski sadržaj i slično) uz mogućnost
+         postavljanja parkovne, urbane i likovne opreme,
+      - osnovu zelenila treba činiti postojeće visoko raslinje koje je, uz pojedinačna vrijedna stabla
+         koprivića i postojeće uređene vrtove, potrebno sačuvati.
+Za uređenje javne zelene površine - odmorište oznake Z3b utvrđuju se sljedeći uvjeti:
+      - planirano je uređenje integralne javne zelene površine, kao perivoja suvremenog koncepta
+         oblikovanja s planski raspoređenom vegetacijom i parkovnom opremom namijenjenom odmoru
+         na otvorenom prostoru,
+      - najmanje 40% površine građevne čestice treba predvidjeti za sadnju visokog zelenila, a preostalu
+         površinu potrebno je projektirati za sadnju parternog raslinja, travnate površine te uređenje
+         pješačkih putova,
+      - osnovu zelenila trebaju činiti sljedeće vrste: koprivić, crnika, cedar, čempres, murva, kamforovac,
+         magnolija, pitospora i lovor,
+      - grmlje treba koristiti u manjoj mjeri, neposredno ispod podzida i rubno, na najvišim kotama, gdje
+         je potrebno ostvariti zeleni okvir prirodne zaštite od buke i prašine s ulice,
+      - u funkciji korištenja odmorišta planira se gradnja pješačke staze, vidikovca, dječjeg igrališta,
+         odmorišta, trim staze, nadstrešnice, pergole i manjih komunalnih građevina i uređaja te
+         postavljanje likovne opreme, fontane, skulpture i drugo,
+      - glavna pješačka staza treba ostvariti slobodnu širinu pješačkog prolaza najmanje 2,0 m i u pravilu
+         uzdužni nagib do 5%, a na nogostup glavne gradske ulice oznake GU I. priključuje se odvojkom
+         širine najmanje 3,0 m,
+      - duž poteza pješačke staze koji je označen kartografskim prikazom broj 3.1. potrebno je ostvariti
+         kontinuirani pješački prolaz u jednoj razini (bez stuba),
+      - igrališta i rekreacijske površine, koje mogu zauzimati najviše 30% površine građevne čestice,
+         potrebno je smjestiti na način da ne presijecaju glavne pješačke komunikacije,
+      - ulaze i glavne šetnice potrebno je opremiti ekološkom javnom rasvjetom koja osvjetljava hodnu
+         površinu.
+urbanistički studio rijeka d.o.o.                                                                              28
+[STRANICA 29]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                             08/16
+Gradnja i uređenje javne zelene površine - odmorište/vrt s pratećom građevinom oznake Z3c određuje se
+prema uvjetima iz Tablice 1.d koja se nalazi u privitku i čini sastavni dio ove Odluke te sljedećim uvjetima:
+     - planirano je uređenje zelene površine namijenjene odmoru, urbanom vrtlarenju (povrtnjak,
+          voćnjak, cvijetnjak i slično) i rekreaciji (dječje igralište, rekreacijski sadržaj i slično), uz mogućnost
+          postavljanja parkovne i likovne opreme,
+     - u sklopu zelene površine planira se gradnja prateće građevine s ugostiteljskim sadržajem i
+          terasom te drugim pratećim sadržajima (npr. javni sanitarni čvor, spremište alata i opreme, dječje
+          igralište i slično),
+     - krov prateće građevine treba biti ravan i prohodan te se uređuje i koristi kao javna pješačka
+          površina, dostupna u nastavku nogostupa glavne gradske ulice oznake GU I. i na istoj nivelacijskoj
+          koti kao nogostup,
+     - ugostiteljsku terasu dozvoljeno je natkriti pergolom s penjačicom.
+Za uređenje dječjeg igrališta oznake DI koje se planira unutar javne zelene površine-odmorište/vrt oznake
+Z3a utvrđuju se sljedeći uvjeti:
+      a) najmanja površina dječjeg igrališta iznosi:
+         - za djecu do 3 godine starosti 50 m2,
+         - za djecu od 3 do 6 godina starosti 250 m2, a iznimno, površina može biti i manja, ali ne smije
+             iznositi manje od 150 m2,
+       b) dječje igralište za djecu od 3 do 6 godina starosti mora biti ograđeno čvrstom ogradom čija
+           visina iznosi najmanje 0,80 m,
+       c) podne površine ispod dječjih sprava moraju biti od elastičnih materijala.
+Za uređenje zaštitne zelene površine oznake Z utvrđuju se sljedeći uvjeti:
+      - površinu je potrebno urediti pretežito visokim zelenilom, a postojeće zelenilo održavati i
+         obogaćivati sadnjom novog zelenila,
+      - dozvoljeno je urediti prostor za rastrčavanje pasa i postavljanje reklamnog stupa,
+      - gradnja na površinama zaštitnog zelenila nije dozvoljena, osim gradnje potpornih zidova, nasipa,
+         retencija, ograda i slično,
+      - potporne zidove dozvoljeno je graditi od betona ili kamena, visine do 3,0 m od kote uređene
+         površine, a iznimno potporni zid uz nogostup glavne gradske ulice oznake GU I. i pojas željeznice
+         može biti i veće visine.
+Za uređenje drvoreda utvrđuju se sljedeći uvjeti:
+      - drvored je, u pravilu, potrebno saditi unutar kontinuiranog i otvorenog zemljanog pojasa s
+         međuprostorom ispunjenim zelenilom ili vodopropusnim zastorom/pločnikom ili unutar zelene
+         površine, a ukoliko isto nije moguće, stabla je potrebno saditi unutar površine čija širina iznosi
+         najmanje 1,0 m, odnosno unutar građevne čestice glavne gradske ulice oznake GU I. širine rubne
+         zelene površine od najmanje 1,50 m,
+      - izbor biljnih vrsta potrebno je prilagoditi stupnju ugroženosti pojedinih poteza, odnosno,
+         potrebno je odabrati vrste koje su otpornije na zagađenje i vrste koje se radijusom korijenja mogu
+         prilagoditi raspoloživom prostoru,
+      - prilikom utvrđivanja smještaja drvoreda, potrebno je osigurati sigurnosni razmak između
+         korijenja drveća i podzemnih vodova javne, komunalne i druge infrastrukture.
+urbanistički studio rijeka d.o.o.                                                                                29
+[STRANICA 30]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                       08/16
+Postojeći drvored, podignut duž nogostupa glavne gradske ulice oznake GU I., potrebno je čuvati, urediti i
+dopuniti novim sadnicama na mjestu nedostajućih ili slabo razvijenih sadnica, sukladno kartografskom
+prikazu broj 3.1. te sljedećim uvjetima:
+      - uz dominirajuću monokulturu koprivića planira se sadnja stabala crnike i jasena,
+      - stablašice je potrebno izjednačiti po njihovoj dobnoj zrelosti te dimenzijama debla i krošnje kako
+          bi se postigao red i jednoobraznost urednog gradskog drvoreda,
+      - postojeće krošnje potrebno je sanirati,
+      - parter je potrebno urediti u cilju zaštite korijenovog vrata i iz estetskih razloga,
+      - iznimno, radi uređenja stajališta javnog gradskog prijevoza, ostvarenja interventnog vatrogasnog
+          prilaza, pješačke pristupačnosti osobama s invaliditetom i smanjene pokretljivosti te drugih
+          sličnih razloga temeljenih na posebnim uvjetima, moguće je uklanjanje do pet stablašica u nizu.
+       Sadnja drvoreda planirana je obostrano duž planirane ostale ulice oznake U1, na površini građevne
+čestice ceste i na površini susjednih građevnih čestica te na dijelu uz regulacijski pravac, a sukladno
+kartografskom prikazu broj 3.1.
+       Raspored stabala u drvoredu prikazan je shematski te će se detaljnije odrediti projektima uređenja
+okoliša građevina sukladno potrebama za osiguranjem pješačkog, servisnog, vatrogasnog i sličnog pristupa
+građevinama.
+       Osnovu drvoreda treba činiti zimzelena stablašica kamforovac (Cinnamomum camphora) radi
+stabilnosti uvjerljivog zelenila tokom cijele godine.
+      Područje obuhvata Plana potrebno je opremiti kvalitetnim elementima urbane opreme na dijelu
+zelenih i ostalih javnih površina, i to: elementima vizualnih komunikacija, informacijskim panoima,
+elementima javne rasvjete, klupama za sjedenje na neizgrađenim površinama, koševima za otpatke i
+drugim elementima urbane opreme.
+      Elementi urbane opreme moraju naglasiti posebnost i pridonijeti prepoznatljivosti prostora, a
+prednost je potrebno dati urbanoj opremi od prirodnih materijala.
+6.       Mjere zaštite prirodnih i kulturno-povijesnih cjelina i građevina i ambijentalnih vrijednosti
+       Prirodne i ambijentalne posebnosti, izražene u vidu autohtonog zelenila, vrtova, pojedinačnih
+vrijednih stabala, drvoreda, stubišta i pješačkih staza, poteza i točaka panoramskih i vizurnih vrijednosti,
+potrebno je očuvati sukladno kartografskom prikazu broj 3.1.
+       Na točkama panoramskih i vizurnih vrijednosti nije dozvoljena gradnja koja ih umanjuje ili zaklanja.
+7.       Gospodarenje otpadom
+       Otpad je potrebno odvojeno skupljati putem tipiziranih spremnika koji se postavljaju na lokaciji
+planiranoj za uređenje eko-otoka, sukladno kartografskom prikazu broj 3.1.
+       Za postavljanje tipiziranih spremnika potrebno je urediti betonske podeste, površine najviše 12 m2
+(ekvivalent četiri spremnika), koji mogu biti ograđeni živicom, zidom ili slično.
+       Spremnik je moguće smjestiti u sklopu građevne čestice, uz rub koji je orijentiran prema javno-
+prometnoj površini.
+       Povremeno skupljanje glomaznog komunalnog otpada dozvoljeno je organizirati na javnoj površini.
+urbanistički studio rijeka d.o.o.                                                                          30
+[STRANICA 31]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                         08/16
+Otpad koji nastaje u sklopu gospodarskog sadržaja obvezno se razvrstava, odvojeno skuplja i privremeno
+skladišti unutar zatvorenog dijela vlastitog poslovnog prostora te predaje ovlaštenom skupljaču ili
+prijevozniku.
+      Nije dozvoljeno trajno odlaganje otpada, a otpadom onečišćene površine treba sanirati.
+      Proizvođači otpada i svi sudionici u postupanju s otpadom dužni su redovito zbrinjavati otpad na
+propisan način.
+8.       Mjere sprječavanja nepovoljna utjecaja na okoliš
+         Mjere sprečavanja nepovoljnog utjecaja na okoliš obuhvaćaju skup aktivnosti usmjerenih na zaštitu
+sastavnica okoliša i zaštitu od utjecaja opterećenja na okoliš i uključuju zaštitu tla, zaštitu zraka, zaštitu
+voda, zaštitu od buke i zaštitu od svjetlosnog onečišćenja, zaštitu od elektromagnetskog zračenja, a
+provode se sukladno propisima kojima se uređuju područje zaštite okoliša i odgovarajućim provedbenim
+propisima.
+         U svrhu očuvanja ekološke stabilnosti obvezno je postići i očuvati planiranu kakvoću okoliša kako
+slijedi:
+         - I. kategoriju kakvoće zraka,
+         - II. kategoriju ostalih podzemnih voda (koje se ne koriste za piće),
+         - dopuštenu razinu buke u sredini u kojoj ljudi borave i rade.
+8.1.     Mjere zaštite zraka
+U cilju očuvanja I. kategorije kakvoće zraka planira se:
+       - izvedba plinoopskrbne mreže radi korištenja plina kao čistog energenta,
+       - mogućnost postavljanja fotonaponskih i solarnih panela u cilju korištenja obnovljivih izvora
+          energije,
+       - uređenje zelenih površina i drvoreda uz prometnice,
+       - očuvanje i uređenje zelenih površina na neizgrađenim površinama.
+8.2.     Mjere zaštite voda
+       Temeljem Odluke o zaštiti izvorišta vode za piće u slivu izvora u Gradu Rijeci i slivu izvora u Bakarskom
+zaljevu ("Službene novine Primorsko-goranske županije" broj 35/12 i 31/13) područje obuhvata Plana nalazi
+se izvan zone sanitarne zaštite.
+       Oborinske otpadne vode s prometnih površina potrebno je rješavati lokalno, upuštanjem voda u
+teren putem retencijskih i upojnih građevina.
+8.3.     Mjere zaštite tla
+         U cilju očuvanja tla potrebno je:
+         - tijekom gradnje provoditi iskop i uklanjanje tla na način da se sačuva gornji, biološko aktivni sloj
+            tla i iskoristi za hortikulturno uređenje površina,
+urbanistički studio rijeka d.o.o.                                                                             31
+[STRANICA 32]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                         08/16
+      - materijal građevinskog iskopa na području obuhvata Plana potrebno je koristiti za radove
+         nasipavanja na obuhvaćenom području i to posebno u okviru pripremnih i zemljanih radova
+         uređenja javnih i zaštitnih zelenih površina.
+      Preporuča se izgradnja spremnika za sakupljanje oborinskih voda s nepropusnih uređenih površina i
+njihovo korištenje za zalijevanje zelenih površina i slične potrebe.
+8.4.     Mjere zaštite od buke
+Mjere zaštite od buke planiraju se kako slijedi:
+      - prilikom rekonstrukcije prometnih građevina obvezno je očuvati postojeće drvorede i zaštitne
+         zelene površine te saditi zamjenske i nove,
+      - uređenje zelenih površina u sklopu građevnih čestica potrebno je provoditi pretežno sadnjom
+         visokog zelenila,
+      - prilikom projektiranja građevina stambene namjene potrebno je primjenjivati materijale kojima
+         se osigurava zvučna izolacija od pojačane buke iz vanjskih izvora prisutnih u kontaktnom prostoru
+         glavne gradske ulice oznake GU I. i željezničke pruge (Zagreb - Rijeka– državna granica),
+      - na mjestima emisije prekomjerne buke planira se ugradnja linijskih panela za zaštitu od buke koji
+         se estetski uklapaju u okoliš (prozirne barijere i slično).
+         - imisija buke koja bi nastala od novoprojektiranih, izgrađenih ili rekonstruiranih odnosno
+           adaptiranih građevina s pripadnim izvorima buke ne smije prelaziti dopuštene razine buke
+           određene člankom 267. GUP-a.
+8.5.     Mjere zaštite od svjetlosnog onečišćenja
+       U cilju zaštite od svjetlosnog onečišćenja biljnog i životinjskog svijeta i njihovih staništa, za javnu i
+vanjsku rasvjetu dozvoljava se korištenje isključivo ekološke rasvjete, tj. sustava uređaja projektiranih na
+način da omogućavaju najviše standarde zaštite okoliša i najviše sigurnosne standarde, uz upotrebu
+ekološki prihvatljivih i zasjenjenih svjetiljki
+       Svjetiljke iz stavka 1. ovoga članka potrebno je postaviti na način da ne dolazi do štetnih isijavanja
+svjetlosti prema nebu, susjednim građevinama i površinama.
+       U sustavu javne rasvjete, moraju se primjenjivati svjetiljke koje daju isti svjetlosni učinak uz manju
+potrošnju energije, uzimajući u obzir najučinkovitije raspoložive tehnike i tehnologije.
+8.6.     Mjere zaštite od elektromagnetskog zračenja
+U cilju provedbe zaštite od elektromagnetskog zračenja, može se dozvoliti postavljanje osnovne postaje
+pokretne elektroničke komunikacijske mreže (antenski sustav) na udaljenosti najmanje 100,0 m od
+područja povećane osjetljivosti za elektromagnetska polja (stambena, stambeno - poslovna i poslovno-
+stambena građevina u kojoj se osobe mogu zadržavati i 24 sata dnevno, hotel i dječje igralište).
+8.7.     Mjere posebne zaštite
+        Mjere posebne zaštite obuhvaćaju mjere posebne zaštite od prirodnih opasnosti, a koje uključuju:
+mjere zaštite od potresa, mjere zaštite od štetnog djelovanja voda i mjere zaštite od ostalih prirodnih
+uzroka, osobito onih koji spadaju u kategoriju ekstremnih vremenskih uvjeta (suša, toplinski val, olujno ili
+orkansko nevrijeme i jaki vjetar, klizišta, tuča, snježne oborine te poledica) te mjere posebne zaštite od
+urbanistički studio rijeka d.o.o.                                                                             32
+[STRANICA 33]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                      08/16
+tehničko-tehnoloških opasnosti koje uključuju mjere zaštite od požara, mjere zaštite u gospodarskim
+objektima, mjere zaštite u prometu pri prijevozu opasnih tvari i mjere zaštite od epidemiološke i sanitarne
+opasnosti.
+      Na području obuhvata Plana mogu se očekivati sljedeći izvanredni događaji s većim posljedicama:
+      - potres > od 7° MCS,
+      - olujni i orkanski vjetar (vjetar > 8 Bofora),
+      - požar,
+      - tehničko - tehnološke i prometne nesreće u prijevozu većih količina opasnih tvari,
+      - ratna djelovanja i terorizam.
+8.7.1. Mjere zaštite od požara
+      Zaštitu od požara potrebno je provoditi sukladno propisima kojima se regulira područje zaštite od
+požara i odgovarajućih provedbenih propisa.
+      Na području obuhvata Plana potrebno je provoditi sljedeće mjere zaštite od požara:
+      - kod određivanja međusobne udaljenosti između objekata potrebno je voditi računa o požarnom
+          opterećenju objekata, intenzitetu toplinskog zračenja kroz otvore objekata, vatrootpornosti
+          objekata i fasadnih zidova, meteorološkim uvjetima i drugo. Ako se grade slobodnostojeći niski
+          građevinski objekti, njihova međusobna udaljenost trebala bi biti jednaka visini višeg objekta,
+          odnosno minimalno 6,0 metara. Međusobni razmak kod stambeno-poslovnih objekata ne može
+          biti manji od visine sljemena krovišta višeg objekta. Udaljenost objekata od ruba javne prometne
+          površine mora biti jednaka polovici visine do vijenca krova objekta. Ukoliko se ne može postići
+          minimalna propisana udaljenost među objektima potrebno je predvidjeti dodatne, pojačane
+          mjere zaštite od požara sukladno važećim propisima,
+      - kod projektiranja građevina, prilikom procjene ugroženosti od požara, u prikazu mjera zaštite od
+          požara kao sastavnom dijelu projektne dokumentacije, potrebno je primjenjivati odredbe
+          Pravilnika o otpornosti na požar i drugim zahtjevima koje građevine moraju zadovoljavati u
+          slučaju požara. Kod projektiranja građevina, u prikazu mjera zaštite od požara kao sastavnom
+          dijelu projektne dokumentacije, potrebno je primjenjivati numeričku metodu TRVB 100 ili neku
+          drugu općepriznatu metodu,
+      - kod projektiranja novih prometnica i mjesnih ulica ili rekonstrukcije postojećih obvezno je
+          planiranje vatrogasnih pristupa koji imaju propisanu širinu, nagibe, okretišta, nosivost i radijuse
+          zaokretanja sukladno Pravilniku o uvjetima za vatrogasne pristupe,
+      - prilikom gradnje i rekonstrukcije vodoopskrbnih sustava obvezno je planiranje izgradnje
+          hidrantske mreže sukladno Pravilniku o tehničkim normativima za hidrantsku mrežu za gašenje
+          požara,
+      - za gradnju građevina i postrojenja za skladištenje i promet zapaljivih tekućina i/ili plinova, moraju
+          se poštivati odredbe Zakona o zapaljivim tekućinama i plinovima kao i propisa donesenih na
+          temelju tog zakona,
+      - potrebno je dosljedno se pridržavati prijedloga tehničkih i organizacijskih mjera iz Procjene
+          ugroženosti od požara Grada Rijeke te važeće zakonske regulative i pravila tehničke prakse za
+          područje zaštite od požara,
+      - prilikom projektiranja i gradnje garaža, zbog nedostatka domaćih propisa, potrebno je primijeniti
+          austrijske norme TRVB N106, OIB smjernicu 2.2, odnosno prema posebnim uvjetima građenja,
+urbanistički studio rijeka d.o.o.                                                                          33
+[STRANICA 34]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                         08/16
+         - kod projektiranja specijaliziranih trgovačkih prostora-trgovina u vidu shopping-mall-a potrebno
+           je primjenjivati austrijske smjernice TRVB N138 i TRVB N139, odnosno prema posebnim uvjetima
+           građenja,
+         - sukladno Zakonu o zaštiti od požara potrebno je izraditi elaborat zaštite od požara za složenije
+           građevine (građevine skupine 2),
+         - za građevine je potrebno je osigurati vatrogasni pristup sukladno Pravilniku o uvjetima za
+           vatrogasne pristupe.
+8.7.2. Mjere zaštite od potresa
+       Razgraničenje područja prema seizmičkim karakteristikama tla, slobodan neizgrađen prostor
+namijenjen za okupljanje i evakuaciju ljudi, lokacija privremenog odlagališta materijala od urušavanja
+građevina, pravci za evakuaciju i drugo, prikazani su na kartografskom prikazu broj 3.2.
+       Vrijednosti prema kojima stupanj seizmičnosti iznosi 7+, a koeficijent seizmičnosti iznosi 0,027, 0,033
+i 0,040, mjerodavne su do izrade nove seizmičke karte Primorsko-goranske županije.
+       Zaštita od potresa provodi se protupotresnim projektiranjem i građenjem građevina.
+       Tehničkom dokumentacijom za izgradnju građevina čija je visina veća od 12,0 m, potrebno je
+dokazati da je konstrukcija građevine otporna na rušenje od elementarnih nepogoda i da u slučaju ratnih
+razaranja rušenje građevine neće u većem opsegu ugroziti živote ljudi i izazvati oštećenja na drugim
+građevinama.
+       Infrastrukturne građevine, a osobito hidrotehničke, energetske, elektroničke komunikacijske,
+cestovne i željezničke građevine potrebno je projektirati, graditi i rekonstruirati na način da izdrže i najveći
+stupanj potresa.
+8.7.3. Mjere sklanjanja ljudi
+      Na području obuhvata Plana nije obvezna izgradnja skloništa osnovne zaštite.
+      Kod gradnje podzemnih dijelova građevina potrebno je voditi računa o mogućnosti brze prilagodbe
+za potrebe sklanjanja ljudi.
+      U trenutku neposredne opasnosti po ljude, planira se provođenje mjera sklanjanja izradom zaklona
+rovovskog tipa i premještanja ljudi.
+9.       Mjere provedbe plana
+      Nove građevine mogu se graditi na uređenom zemljištu.
+      Postojeće obiteljske građevine na području javne zelene površine – odmorište/vrt oznake Z3d
+dozvoljeno je održavati.
+      Građevna čestica mora imati osiguran kolni i pješački pristup na javnu prometnu površinu - ulicu,
+propisan broj parkirališnih/garažnih mjesta, priključak na propisani sustav odvodnje sanitarnih otpadnih
+voda, priključak na sustav vodoopskrbe i priključak na elektroenergetski sustav, a sve kako je propisano
+odredbama ove Odluke.
+      Sigurnost građevina i stabilizacija tla prema susjednim građevnim česticama osigurava se izvedbom
+konstrukcije geotehničkih sidara, obložnog/potpornog zida i/ili nasipa potrebne visine i slično, kojom će se
+na prostoru predmetnih i susjednih građevnih čestica ostvariti privremeno ili trajno uklapanje zahvata u
+prostoru.
+urbanistički studio rijeka d.o.o.                                                                             34
+[STRANICA 35]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                        08/16
+       U provedbi Plana, a radi sagledavanja cjeline područja i optimalnog uklapanja pojedinačnog zahvata
+u prostor, potrebno je koristiti stručne podloge Plana, uključujući i idejna rješenja prometnica i komunalne
+infrastrukture te javnih zelenih površina.
+(1)      Unutar građevne čestice prometne površine (ulice, pješačkog puta i pješačke staze) moraju biti
+smješteni svi sastavni dijelovi građevine uključujući potporne zidove s temeljima te objektima za odvodnju
+oborinskih voda i ostala komunalna infrastrukturna mreža.
+(2)      Dozvoljava se usklađenje granice građevne čestice iz stavka 1. ovoga članka sukladno zemljišno-
+knjižnom stanju pojedine nekretnine i optimalnom tehničkom rješenju prometne površine, komunalne
+infrastrukture te željezničke pruge i stajališta, kada to ne remeti provedbu Plana.
+9.1.     Uvjeti povezivanja sa željezničkim stajalištem Krnjevo
+Na području poslovne – pretežito trgovačke namjene oznake K2 potrebno je osigurati pješačko povezivanje
+željezničkog stajališta Krnjevo s glavnom gradskom ulicom oznake GU I. te planirati 25
+garažnih/parkirališnih mjesta za potrebe korisnika željezničkog stajališta.
+III.     ZAVRŠNE ODREDBE
+Elaborat Plana izrađen je u pet (5) izvornika koji su ovjereni pečatom Gradskog vijeća Grada Rijeke i
+potpisom predsjednika Gradskog vijeća Grada Rijeke.
+Izvornici Plana čuvaju se u Odjelu gradske uprave za razvoj, urbanizam, ekologiju i gospodarenje zemljištem
+Grada Rijeke, Odjelu gradske uprave za provedbu dokumenata prostornog uređenja i građenje Grada
+Rijeke, Ministarstvu graditeljstva i prostornog uređenja, Javnoj ustanovi Zavodu za prostorno uređenje
+Primorsko‐goranske županije i Hrvatskom zavodu za prostorni razvoj – Zavodu za prostorno planiranje.
+Tekstualni i grafički dijelovi te obvezni prilozi Plana iz članka 5. ove Odluke, koji čine sastavni dio Odluke,
+nisu predmetom objave.
+Ova Odluka stupa na snagu osmoga dana od dana objave u "Službenim novinama Grada Rijeke".
+urbanistički studio rijeka d.o.o.                                                                            35
+[STRANICA 36]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                                 08/16
+PRILOG: Tablica 1.
+Tablica 1.a:         Uvjeti gradnje na površini poslovne - pretežito trgovačke namjene (K2)
+najmanja dozvoljena površina građevinske čestice                                  2.000 m2
+namjena građevine                                                       poslovna – pretežito trgovačka
+dozvoljeni koeficijent izgrađenosti (kig)                                      od 0,5 do 0,75
+dozvoljeni koeficijent iskorištenosti (kis)                                      od 2 do 2,5
+najveći dozvoljeni broj nadzemnih i djelomično
+                                                                                       5
+ukopanih etaža
+najveći dozvoljeni broj podzemnih, potpuno
+                                                                                ne određuje se
+ukopanih etaža
+najveća dozvoljena visina građevine (V) *                                            28 m
+najveća dozvoljena ukupna visina građevine*                                      (V) + 1,0 m
+najmanja dozvoljena udaljenost građevnog od            prema glavnoj pješačkoj stazi                         8,0 m
+regulacijskog pravca                                   prema ulici U1                                        6,0 m
+najmanja udaljenost građevine od površine              10,0 m
+stambene namjene i od površine mješovite               - iznimno je na manjoj udaljenosti dozvoljena gradnja
+pretežito poslovne namjene                             konstrukcije evakuacijskih stuba i sl. širine do 2,5 m
+                                                       od odvojka ulice U1                                    4,0 m
+najmanja udaljenost nadzemnog dijela građevine
+                                                       od javne zelene površine (Z3)                          5,0 m
+najmanja udaljenost podzemnog dijela                                                 4,0 m
+građevine*** od granice građevne čestice               iznimno prema granici sa Z3b i PP2                    0,0 m
+                                                       30 % površine građevne čestice
+najmanja površina hortikulturno uređene
+                                                       20 % površine građevne čestice ako se izvodi zeleni krov na
+površine**
+                                                       najmanje 60% površine građevine
+najmanja površina zelenog krova                        50 % površine krova
+najmanja površina ozelenjenog pročelja                 30 % površine pročelja garažnih i gospodarskih etaža
+najmanji broj parkirališnih/garažnih mjesta            sukladno članku 26. Odluke
+najmanji broj parkirališnih mjesta u garaži            50 % od potrebnog broja
+najmanja širina kraka vanjskog stubišta otvorenog      3,0 m - od nogostupa GU I. do nogostupa ulice U1
+za javno korištenje                                    2,0 m - od javne zelene površine (Z3b) do nogostupa ulice U1
+Tablica 1.b:         Uvjeti gradnje na površini mješovite - pretežito poslovne namjene (M2)
+tip građevine                                          višekatna građevina          toranj               neboder
+najmanja dozvoljena površina građevinske čestice                                  2.000 m2
+                                                       - poslovna
+                                                       - poslovno-stambena: poslovna namjena više od 50% GBP
+namjena građevine                                                   stambena i druga namjena najmanje 33% GBP
+                                                       - stambeno-poslovna: stambena namjena više od 50% GBP
+                                                                      poslovna i druga namjena najmanje 33% GBP
+dozvoljeni koeficijent izgrađenosti (kig)                                         od 0,2 do 0,75
+najveći dozvoljeni koeficijent iskorištenosti (kis)           1,5 - 4,5,             2,5 -7,0          3,0 - 8,0
+najmanji dozvoljeni koeficijent iskorištenosti                                         0,6
+najveći dozvoljeni broj nadzemnih i djelomično
+                                                                 7                    10                    20
+ukopanih etaža
+                                                       2 nadzemne etaže: poslovna građevina
+najmanji dozvoljeni broj etaža                         6 nadzemnih etaža: poslovno-stambena i stambeno-poslovna
+                                                       građevina
+najveći dozvoljeni broj podzemnih, potpuno
+                                                       ne određuje se
+ukopanih etaža
+najveća dozvoljena visina građevine (V)*                      21,0 m                30,0 m               72,0 m
+najveća dozvoljena ukupna visina građevine*                                       (V) + 2,0 m
+urbanistički studio rijeka d.o.o.                                                                                     36
+[STRANICA 37]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                                  08/16
+najmanja dozvoljena udaljenost građevnog od            prema GU I.                                              6,0 m
+regulacijskog pravca                                   prema ulici U1                                           6,0 m
+najmanja udaljenost nadzemnog dijela građevine
+                                                       4,0 m
+od odvojka ulice U1
+najmanja udaljenost podzemnog dijela
+                                                       4,0 m
+građevine*** od granice građevne čestice
+najmanja površina hortikulturno uređene
+                                                       30 % površine građevne čestice
+površine**
+najmanji broj parkirališnih/garažnih mjesta            sukladno članku 26. Odluke
+najmanji broj parkirališnih mjesta u garaži            50 % od potrebnog broja
+Tablica 1.c:         Uvjeti gradnje stambene i stambeno poslovne građevine na površini stambene namjene (S)
+tip građevine                                           višekatna građevina           toranj             neboder
+najmanja dozvoljena površina građevinske čestice                                   3.000 m2
+najveća dozvoljena površina građevinske čestice                                 = površini zone S
+                                                       - stambena
+                                                       - stambeno-poslovna: stambena namjena više od 50% GBP,
+namjena građevine
+                                                       poslovna, javna i društvena i druga namjena najmanje 33%
+                                                       GBP
+najveći dozvoljeni koeficijent izgrađenosti (kig)                                     0,7
+najveći dozvoljeni koeficijent iskorištenosti (kis)                                   4,0
+najveći dozvoljeni broj nadzemnih i djelomično
+                                                                 7                      10                     15
+ukopanih etaža
+najveći dozvoljeni broj        podzemnih, potpuno
+                                                                                ne određuje se
+ukopanih etaža
+najveća dozvoljena visina građevine (V) *                      21,0 m                 30,0 m              50,0 m
+najveća dozvoljena ukupna visina građevine*                                        (V) + 2,0 m
+najmanja dozvoljena udaljenost građevnog od
+                                                                                     6,0 m
+regulacijskog pravca
+najmanja udaljenost građevine od ruba čestice                                        4,0 m
+najmanja udaljenost građevine prema pješačkom
+                                                                                     5,0 m
+putu PP1
+                                                      12,0 m - dijela građevine u kojem je smještena garaža
+najmanja udaljenost od druge građevine stambene 15,0 m - dijela građevine sa stanovima
+ili poslovne namjene                                  - iznimno je na manjoj udaljenosti dozvoljena gradnja
+                                                      konstrukcije evakuacijskih stuba i sl. širine do 2,5 m
+najmanja       udaljenost     podzemnog        dijela 4,0 m
+građevine*** od granice građevne čestice              iznimno prema granici sa Z3b 0,0 m
+najmanja      površina     hortikulturno    uređene
+                                                      30 % površine građevne čestice
+površine**
+najmanji broj parkirališnih/garažnih mjesta           sukladno članku 26. Odluke
+najmanji broj parkirališnih mjesta u garaži           50 % od potrebnog broja
+Tablica 1.d:         Uvjeti gradnje prateće građevine na javnoj zelenoj površini odmorište/vrt (Z3c)
+                                                                                     poslovna
+namjena građevine
+                                                                                    komunalna
+najmanja dozvoljena površina građevinske čestice                                      150 m2
+najveća dozvoljena površina građevinske čestice                                 = površini zone Z3c
+                                                                     ugostiteljski sadržaj površine do 60 m2
+sadržaji u građevini
+                                                                       javni sanitarni čvor, spremište i sl.
+najveći dozvoljeni koeficijent izgrađenosti (kig)                                      0,25
+najveći dozvoljeni koeficijent iskorištenosti (kis)                                    0,25
+urbanistički studio rijeka d.o.o.                                                                                       37
+[STRANICA 38]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                                           08/16
+najveći dozvoljeni broj nadzemnih i djelomično
+                                                                            1 (suteren)
+ukopanih etaža
+najveća dozvoljena ukupna visina građevine*                                    4,0 m
+najmanja dozvoljena udaljenost građevnog od
+                                                 prema GU I.           gradi se na regulacijskom pravcu (0,0 m)
+regulacijskog pravca
+najmanja udaljenost građevine do ruba čestice    3,0 m
+najmanja udaljenost od stambene građevine        12,0 m
+najveća dozvoljena površina ugostiteljske terase 60 % površine neizgrađenog dijela građevne čestice
+najmanja površina hortikulturno uređene površine 40 % površine neizgrađenog dijela građevne čestice
+najmanji broj parkirališnih/garažnih mjesta      nije planirano osigurati parkirališna mjesta
+* najveća dozvoljena visina građevine mjeri se od najniže kote zaravnatog okolnog zemljišta do gornjeg ruba
+konstrukcije ravnog krova, a najveća dozvoljena ukupna visina građevine se mjeri od iste kote do završenog ruba
+atike ili druge konstrukcije završetka krova
+** u hortikulturno uređenu površinu se obračunava zeleni krov (garaže i dr.) sa završnom kotom na približno istoj
+razini, odnosno najviše 2 m iznad razine okolnih uređenih površina
+*** podzemnim dijelom građevine se smatra i ukopani dio građevine čija je stropna konstrukcija niža ili jednaka
+razini konačno uređene površine uz isti dio građevine, odnosno najviše 2 m iznad razine okolnih uređenih površina
+urbanistički studio rijeka d.o.o.                                                                               38
+[STRANICA 39]
+grad rijeka
+urbanistički plan uređenja dijela područja krnjevo                                          08/16
+B.          GRAFIČKI DIO - KARTOGRAFSKI PRIKAZI
+1.         Korištenje i namjena površina                                               M 1:1000
+2.         Prometna, ulična i komunalna infrastrukturna mreža
+2.1.       Prometna i ulična mreža                                                      M 1:1000
+2.2.a.     Prometna i ulična mreža – uzdužni presjeci                    M 1:200/200, 1:2000/200
+2.2.b.     Prometna i ulična mreža – poprečni presjeci                                   M 1:200
+2.3.       Komunalna infrastrukturna mreža - elektroničke komunikacije                  M 1:1000
+2.4.       Komunalna infrastrukturna mreža - elektroenergetika                          M 1:1000
+2.5.       Komunalna infrastrukturna mreža - vodoopskrba                                M 1:1000
+2.6.       Komunalna infrastrukturna mreža - odvodnja                                   M 1:1000
+2.7.       Komunalna infrastrukturna mreža - plinoopskrba                               M 1:1000
+3.1.       Uvjeti korištenja, uređenja i zaštite površina                               M 1:1000
+3.2.       Uvjeti korištenja, uređenja i zaštite površina
+           - zaštita i spašavanje i mjere posebne zaštite                              M 1:1000
+4.         Način i uvjeti gradnje                                                      M 1:1000
+urbanistički studio rijeka d.o.o.                                                             39
+[STRANICA 40]

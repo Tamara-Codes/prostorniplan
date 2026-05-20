@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import { DM_Sans, Fraunces } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
-import Footer from "@/components/Footer";
 import BottomNav from "@/components/BottomNav";
 
 const dmSans = DM_Sans({
@@ -42,10 +41,9 @@ export default function RootLayout({
       lang="hr"
       className={`${dmSans.variable} ${fraunces.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col grid-bg overflow-x-hidden">
+      <body className="h-full flex flex-col grid-bg overflow-hidden">
         <Header />
-        <main className="flex-1 pb-20 lg:pb-0">{children}</main>
-        <Footer />
+        <main className="flex-1 min-h-0 pb-20 lg:pb-0 flex flex-col">{children}</main>
         <BottomNav />
       </body>
     </html>

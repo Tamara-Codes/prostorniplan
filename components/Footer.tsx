@@ -14,17 +14,8 @@ export default function Footer() {
           </p>
         </div>
         <div className="flex items-center gap-5 text-xs text-navy-400">
-          <Link href="/radar" className="hover:text-navy-700 transition-colors">
-            Radar
-          </Link>
-          <Link href="/planovi" className="hover:text-navy-700 transition-colors">
-            Planovi
-          </Link>
-          <Link href="/asistent" className="hover:text-navy-700 transition-colors">
-            Marica
-          </Link>
-          <Link href="/postavke" className="hover:text-navy-700 transition-colors">
-            Postavke
+          <Link href="/dokumenti" className="hover:text-navy-700 transition-colors">
+            Dokumenti
           </Link>
           <span className="text-navy-300">·</span>
           <a

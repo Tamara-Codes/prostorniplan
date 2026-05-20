@@ -153,22 +153,19 @@ button {
   }
 }
 
-/* Chat thinking indicator — text shimmer */
-.thinking-shimmer {
-  background: linear-gradient(
-    90deg,
-    rgba(61, 95, 154, 0.35) 0%,
-    rgba(15, 29, 51, 0.95) 50%,
-    rgba(61, 95, 154, 0.35) 100%
-  );
-  background-size: 200% 100%;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  animation: thinkingShimmer 2.4s ease-in-out infinite;
+/* Chat thinking indicator — staggered coral dots */
+.thinking-dot {
+  animation: thinkingDot 1.2s ease-in-out infinite;
 }
 
-@keyframes thinkingShimmer {
-  0% { background-position: 150% 0; }
-  100% { background-position: -50% 0; }
+@keyframes thinkingDot {
+  0%, 80%, 100% {
+    transform: scale(0.6);
+    opacity: 0.35;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 1;
+  }
 }
+
