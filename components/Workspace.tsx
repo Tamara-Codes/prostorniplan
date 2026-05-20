@@ -57,6 +57,13 @@ export default function Workspace({ ko, broj }: Props) {
     }
   }, [ko.id, broj]);
 
+  // Reset per-parcel state when switching parcels. The user's chosen zone
+  // and zone-aware chat history don't carry over — a different parcel has
+  // a different zone, different applicable plans, different rules.
+  useEffect(() => {
+    setSelectedZone(null);
+  }, [ko.id, broj]);
+
   useEffect(() => {
     let cancelled = false;
     setState({ status: "loading" });
@@ -200,7 +207,7 @@ export default function Workspace({ ko, broj }: Props) {
         )}
 
         <div className="min-h-0 overflow-hidden">
-          <Chat ko={ko} broj={broj} zone={selectedZone} />
+          <Chat key={`${ko.id}:${broj}`} ko={ko} broj={broj} zone={selectedZone} />
         </div>
       </div>
     </div>
