@@ -42,7 +42,18 @@ export default function Workspace({ ko, broj }: Props) {
   const [zoningOpacity, setZoningOpacity] = useState(0.55);
   const [selectedZone, setSelectedZone] = useState<string | null>(null);
   const [mapCollapsed, setMapCollapsed] = useState(false);
+  // On mobile the map and chat can't fit side-by-side, so they're tabs.
+  // On desktop the tab control is hidden and both render together.
+  const [mobileTab, setMobileTab] = useState<"map" | "chat">("map");
   const zone = selectedZone ? findZone(selectedZone) ?? null : null;
+
+  // Picking a zone is usually the prelude to asking a question, so on
+  // mobile we surface the assistant straight away. On desktop the chat
+  // is already visible — setting the tab is a no-op there.
+  const handleSelectZone = (code: string | null) => {
+    setSelectedZone(code);
+    if (code) setMobileTab("chat");
+  };
 
   // Remember the last parcel the user looked at so the "Marica" nav tab
   // can resume it. Best-effort — storage might be full or blocked.
@@ -62,6 +73,7 @@ export default function Workspace({ ko, broj }: Props) {
   // a different zone, different applicable plans, different rules.
   useEffect(() => {
     setSelectedZone(null);
+    setMobileTab("map");
   }, [ko.id, broj]);
 
   useEffect(() => {
@@ -155,7 +167,7 @@ export default function Workspace({ ko, broj }: Props) {
         <button
           type="button"
           onClick={() => setMapCollapsed((v) => !v)}
-          className="inline-flex items-center gap-1.5 text-xs font-semibold text-navy-600 hover:text-coral-500 transition-colors shrink-0"
+          className="hidden lg:inline-flex items-center gap-1.5 text-xs font-semibold text-navy-600 hover:text-coral-500 transition-colors shrink-0"
           aria-pressed={mapCollapsed}
           title={mapCollapsed ? "Prikaži mapu" : "Sakrij mapu"}
         >
@@ -172,17 +184,55 @@ export default function Workspace({ ko, broj }: Props) {
         </div>
       )}
 
+      {/* Mobile-only tab toggle. On desktop both panels render side-by-side
+          so this control would be redundant. */}
+      <div
+        className="lg:hidden flex items-stretch gap-1 p-1 rounded-lg bg-sand-100 border border-sand-200 shrink-0"
+        role="tablist"
+        aria-label="Mapa ili asistent"
+      >
+        <TabButton
+          active={mobileTab === "map"}
+          onClick={() => setMobileTab("map")}
+        >
+          Mapa i zone
+        </TabButton>
+        <TabButton
+          active={mobileTab === "chat"}
+          onClick={() => setMobileTab("chat")}
+        >
+          <span className="inline-flex items-center gap-1.5">
+            Asistent
+            {selectedZone && mobileTab === "map" && (
+              <span
+                className="inline-flex items-center justify-center min-w-[1.25rem] h-5 px-1 rounded-full bg-coral-500 text-white text-[10px] font-bold"
+                aria-label="Zona odabrana"
+              >
+                •
+              </span>
+            )}
+          </span>
+        </TabButton>
+      </div>
+
       {/* Map + chat grid fills remaining viewport height. Each column is
           bounded by the grid row so contents that grow (chat messages,
-          legend) scroll internally rather than pushing the page. */}
+          legend) scroll internally rather than pushing the page. On mobile
+          only the active tab's column is rendered. */}
       <div
         className={`grid grid-cols-1 ${
           mapCollapsed ? "" : "lg:grid-cols-[3fr_2fr]"
-        } gap-3 lg:gap-4 flex-1 min-h-0 grid-rows-[auto_1fr] lg:grid-rows-[1fr]`}
+        } gap-3 lg:gap-4 flex-1 min-h-0 lg:grid-rows-[1fr]`}
       >
         {!mapCollapsed && (
-          <div className="flex flex-col gap-3 min-h-0 overflow-hidden">
-            <div className="relative rounded-xl overflow-hidden border-2 border-sand-200 bg-sand-100 flex-1 min-h-[360px]">
+          <div
+            className={`${
+              mobileTab === "map" ? "flex" : "hidden lg:flex"
+            } flex-col gap-3 min-h-0 overflow-hidden`}
+            role="tabpanel"
+            aria-label="Mapa i zone"
+          >
+            <div className="relative rounded-xl overflow-hidden border-2 border-sand-200 bg-sand-100 flex-1 min-h-[280px] lg:min-h-[360px]">
               <ParcelMap
                 parcel={parcel}
                 center={center}
@@ -197,20 +247,52 @@ export default function Workspace({ ko, broj }: Props) {
                 onOpacityChange={setZoningOpacity}
               />
             </div>
-            <div className="h-[160px] shrink-0">
+            <div className="h-[200px] lg:h-[160px] shrink-0">
               <ZoneLegend
                 selectedCode={selectedZone}
-                onSelect={setSelectedZone}
+                onSelect={handleSelectZone}
               />
             </div>
           </div>
         )}
 
-        <div className="min-h-0 overflow-hidden">
+        <div
+          className={`${
+            mobileTab === "chat" ? "block" : "hidden lg:block"
+          } min-h-0 overflow-hidden`}
+          role="tabpanel"
+          aria-label="Asistent"
+        >
           <Chat key={`${ko.id}:${broj}`} ko={ko} broj={broj} zone={selectedZone} />
         </div>
       </div>
     </div>
+  );
+}
+
+function TabButton({
+  active,
+  onClick,
+  children,
+}: {
+  active: boolean;
+  onClick: () => void;
+  children: React.ReactNode;
+}) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      role="tab"
+      aria-selected={active}
+      className={`flex-1 px-3 py-2 rounded-md text-sm font-semibold tracking-tight transition-colors ${
+        active
+          ? "bg-white text-navy-900 shadow-sm"
+          : "text-navy-500 hover:text-navy-700"
+      }`}
+    >
+      {children}
+    </button>
   );
 }
 
