@@ -144,11 +144,11 @@ export default function Workspace({ ko, broj }: Props) {
         ) : null}
         {zone && (
           <span
-            className="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md border border-sand-200 bg-white text-xs font-semibold text-navy-800"
+            className="inline-flex items-center gap-1.5 px-2.5 py-1 lg:px-2 lg:py-0.5 rounded-md border border-coral-200 lg:border-sand-200 bg-coral-50 lg:bg-white text-sm lg:text-xs font-semibold text-navy-800"
             title={zone.description}
           >
             <span
-              className="inline-block w-2.5 h-2.5 rounded-sm border border-black/10"
+              className="inline-block w-3 h-3 lg:w-2.5 lg:h-2.5 rounded-sm border border-black/10"
               style={{ background: zone.color }}
               aria-hidden
             />
@@ -156,14 +156,18 @@ export default function Workspace({ ko, broj }: Props) {
             <button
               type="button"
               onClick={() => setSelectedZone(null)}
-              className="ml-1 text-navy-300 hover:text-coral-500"
+              className="ml-1 text-navy-400 hover:text-coral-500"
               aria-label="Očisti zonu"
             >
               ×
             </button>
           </span>
         )}
-        <PlanChips plans={applicablePlans} loading={state.status === "loading"} />
+        {/* Plan chips are noisy on a phone; the chat citations name the
+            relevant plan anyway, so they're desktop-only. */}
+        <span className="hidden lg:contents">
+          <PlanChips plans={applicablePlans} loading={state.status === "loading"} />
+        </span>
         <button
           type="button"
           onClick={() => setMapCollapsed((v) => !v)}
@@ -189,7 +193,7 @@ export default function Workspace({ ko, broj }: Props) {
       <div
         className="lg:hidden flex items-stretch gap-1 p-1 rounded-lg bg-sand-100 border border-sand-200 shrink-0"
         role="tablist"
-        aria-label="Mapa ili asistent"
+        aria-label="Mapa ili Marica"
       >
         <TabButton
           active={mobileTab === "map"}
@@ -202,14 +206,12 @@ export default function Workspace({ ko, broj }: Props) {
           onClick={() => setMobileTab("chat")}
         >
           <span className="inline-flex items-center gap-1.5">
-            Asistent
+            Marica
             {selectedZone && mobileTab === "map" && (
               <span
-                className="inline-flex items-center justify-center min-w-[1.25rem] h-5 px-1 rounded-full bg-coral-500 text-white text-[10px] font-bold"
+                className="inline-flex w-2 h-2 rounded-full bg-coral-500"
                 aria-label="Zona odabrana"
-              >
-                •
-              </span>
+              />
             )}
           </span>
         </TabButton>
@@ -261,7 +263,7 @@ export default function Workspace({ ko, broj }: Props) {
             mobileTab === "chat" ? "block" : "hidden lg:block"
           } min-h-0 overflow-hidden`}
           role="tabpanel"
-          aria-label="Asistent"
+          aria-label="Marica"
         >
           <Chat key={`${ko.id}:${broj}`} ko={ko} broj={broj} zone={selectedZone} />
         </div>

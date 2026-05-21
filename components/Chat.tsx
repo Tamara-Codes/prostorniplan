@@ -311,7 +311,7 @@ export default function Chat({ ko, broj, zone }: Props) {
 
       {/* Input */}
       <div className="border-t border-sand-200 p-3">
-        <div className="flex items-end gap-2 rounded-lg border border-sand-200 bg-sand-50 px-3 py-2">
+        <div className="flex items-center gap-2 rounded-lg border border-sand-200 bg-sand-50 px-3 py-2">
           <textarea
             ref={inputRef}
             value={input}
@@ -328,18 +328,21 @@ export default function Chat({ ko, broj, zone }: Props) {
                     : 'Pitaj bilo što (npr. „Koja je max visina u M1?")'
             }
             rows={1}
-            className="flex-1 bg-transparent text-navy-800 placeholder:text-navy-300 text-[15px] focus:outline-none resize-none py-1 disabled:cursor-not-allowed"
+            // appearance-none + border-0 neutralizes the inset border iOS
+            // Safari draws on textareas (looks like a vertical line next to
+            // the mic button).
+            className="flex-1 bg-transparent text-navy-800 placeholder:text-navy-300 text-[15px] focus:outline-none resize-none py-1 appearance-none border-0 disabled:cursor-not-allowed"
           />
           <button
             type="button"
             onClick={recording ? stopRecording : startRecording}
             disabled={streaming || transcribing}
-            className={`pb-1 inline-flex items-center justify-center w-6 h-6 transition-colors ${
+            className={`shrink-0 inline-flex items-center justify-center w-9 h-9 rounded-full transition-colors ${
               recording
-                ? "text-coral-500 hover:text-coral-600 animate-pulse"
+                ? "bg-coral-50 text-coral-500 hover:bg-coral-100 animate-pulse"
                 : transcribing
                   ? "text-navy-300 cursor-wait"
-                  : "text-navy-400 hover:text-coral-500 disabled:text-navy-200 disabled:cursor-not-allowed"
+                  : "text-navy-400 hover:text-coral-500 hover:bg-white disabled:text-navy-200 disabled:cursor-not-allowed"
             }`}
             aria-label={recording ? "Zaustavi snimanje" : "Snimi glasovnu poruku"}
             title={recording ? "Zaustavi snimanje" : "Glasovni unos (hrvatski)"}
@@ -373,12 +376,26 @@ export default function Chat({ ko, broj, zone }: Props) {
             )}
           </button>
           <button
+            type="button"
             onClick={send}
             disabled={!input.trim() || streaming || recording || transcribing}
-            className="text-coral-500 hover:text-coral-600 disabled:text-navy-200 disabled:cursor-not-allowed text-lg pb-1"
+            className="shrink-0 inline-flex items-center justify-center w-9 h-9 rounded-full bg-coral-500 hover:bg-coral-600 disabled:bg-sand-200 disabled:cursor-not-allowed text-white transition-colors"
             aria-label="Pošalji"
           >
-            →
+            <svg
+              viewBox="0 0 24 24"
+              width="18"
+              height="18"
+              aria-hidden
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.4"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <line x1="12" y1="19" x2="12" y2="5" />
+              <polyline points="5 12 12 5 19 12" />
+            </svg>
           </button>
         </div>
       </div>
