@@ -96,6 +96,45 @@ function safeSetView(
 const ZONING_IMAGE_SERVER =
   "https://gisportal.pgz.hr/server/rest/services/UI/PGZ_MD_RASTER_4GUP/ImageServer";
 
+/**
+ * The PGŽ ImageServer is a mosaic of ~230 scanned sheets: every edition of
+ * the GUP (original plan 80, amendments 905, 1139, 1232, 1444, 1576) and
+ * every thematic map (karta 1 namjena, 2 promet, 3.x infrastruktura,
+ * 4.x uvjeti korištenja, kartogrami...). Each sheet only "switches on"
+ * inside its own pixel-size window (MinPS/MaxPS in the catalog), so with
+ * the server's default mosaic rule the picture changes with zoom: at one
+ * zoom you get an overview kartogram, at the next a utilities sheet, and
+ * the land-use lines only appear at a few specific zoom levels.
+ *
+ * Locking the mosaic to the land-use (karta 1) detail sheets fixes that:
+ * LockRaster ignores the visibility windows, so the same map is drawn at
+ * every zoom. The list order is the draw order (first wins where sheets
+ * overlap), so the newest edition goes first and older editions only fill
+ * areas the newer ones don't cover.
+ *
+ * IDs are catalog OBJECTIDs, from
+ * `${ZONING_IMAGE_SERVER}/query?where=1=1&outFields=OBJECTID,Name&f=json`.
+ */
+const LAND_USE_RASTER_IDS = [
+  // 1576 — GUP Rijeka, V. izmjene i dopune (1576_karta1O-*, 1576_karta1R*)
+  215, 216, 217, 218, 219, 220, 221, 222, 223, 224,
+  // 1444 — IV. izmjene i dopune (1444_karta1-*)
+  80, 81, 82, 83, 84, 85,
+  // 1232 — izmjene i dopune (1232_karta1-*)
+  61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74,
+  // 1139 — izmjene i dopune (1139_karta1)
+  2,
+  // 905 — izmjene i dopune (905_kartaop*, 905_kartari*)
+  50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60,
+  // 80 — original GUP Grada Rijeke (80_karta0<sheet>)
+  7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
+];
+
+const LAND_USE_MOSAIC_RULE = {
+  mosaicMethod: "esriMosaicLockRaster",
+  lockRasterIds: LAND_USE_RASTER_IDS,
+};
+
 type Props = {
   parcel: Feature<Polygon> | null;
   center: [number, number];
@@ -132,6 +171,7 @@ function ZoningOverlay({ opacity }: { opacity: number }) {
     const layer = esri.imageMapLayer({
       url: ZONING_IMAGE_SERVER,
       opacity,
+      mosaicRule: LAND_USE_MOSAIC_RULE,
       attribution: "GUP Rijeke © Zavod za prostorno uređenje PGŽ",
     });
     layer.addTo(map);
