@@ -1,0 +1,611 @@
+[
+ {
+  "id": "gup-01",
+  "category": "number",
+  "plans": [
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Koja je najveća dozvoljena visina obiteljske građevine na području Pehlin oznake 2-11-6.5 prema GUP-u?",
+  "expected": "8,0 m za obiteljsku građevinu (10,0 m za višeobiteljsku), urbano pravilo broj 6, GUP čl. 102.",
+  "evidence": [
+   {
+    "plan": "rijeka-gup",
+    "text": "Pehlin oznake 2-11-6.5."
+   },
+   {
+    "plan": "rijeka-gup",
+    "text": "8,0 m za obiteljsku građevinu"
+   }
+  ]
+ },
+ {
+  "id": "gup-02",
+  "category": "coefficient",
+  "plans": [
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Koliki su kig i kis za samostojeću obiteljsku kuću u Srdočima (oznaka 2-10-6.3) prema GUP-u?",
+  "expected": "kig 0,3 i kis 0,8 za samostojeću građevinu (urbano pravilo 6, GUP čl. 102).",
+  "evidence": [
+   {
+    "plan": "rijeka-gup",
+    "text": "za samostojeću građevinu 0,3, za dvojnu"
+   }
+  ]
+ },
+ {
+  "id": "gup-03",
+  "category": "distance",
+  "plans": [
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Kolika je najmanja udaljenost kuće od međe na području urbanog pravila broj 6 u GUP-u?",
+  "expected": "Najmanja udaljenost gradivog dijela od ruba građevne čestice je 4,0 m; građevni pravac najmanje 6,0 m od regulacijskog pravca (GUP čl. 102).",
+  "evidence": [
+   {
+    "plan": "rijeka-gup",
+    "text": "udaljenost građevnog pravca od regulacijskog pravca iznosi 6,0 m"
+   }
+  ]
+ },
+ {
+  "id": "gup-04",
+  "category": "number",
+  "plans": [
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Koliko stanova smije imati višeobiteljska građevina na Gornjem Zametu (2-10-6.4)?",
+  "expected": "Najviše četiri stana; obiteljska najviše dva (GUP čl. 102). Povećanje broja stanova rekonstrukcijom nije dozvoljeno.",
+  "evidence": [
+   {
+    "plan": "rijeka-gup",
+    "text": "višeobiteljsku građevinu iznosi četiri stana"
+   }
+  ]
+ },
+ {
+  "id": "gup-05",
+  "category": "parking",
+  "plans": [
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Koliko parkirnih mjesta treba osigurati za stan od 80 m2 prema GUP-u?",
+  "expected": "Dva parkirališna mjesta (stan od 60 do 100 m2 neto), GUP čl. 156.",
+  "evidence": [
+   {
+    "plan": "rijeka-gup",
+    "text": "neto razvijene površine potrebno je osigurati dva parkirališna mjesta"
+   }
+  ]
+ },
+ {
+  "id": "gup-06",
+  "category": "parking",
+  "plans": [
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Koliko parkirnih mjesta treba za restoran prema GUP-u Rijeke?",
+  "expected": "Jedno parkirališno mjesto na 20 m2 neto razvijene površine za ugostiteljsku djelatnost (GUP čl. 156).",
+  "evidence": [
+   {
+    "plan": "rijeka-gup",
+    "text": "za ugostiteljsku djelatnost, na 20"
+   }
+  ]
+ },
+ {
+  "id": "gup-07",
+  "category": "number",
+  "plans": [
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Kolika je najmanja površina građevne čestice za samostojeću kuću u Grohovu prema GUP-u?",
+  "expected": "400 m2 za samostojeću, 300 m2 za dvojnu i završnu građevinu niza, 250 m2 za građevinu u nizu (urbano pravilo 5, GUP čl. 101).",
+  "evidence": [
+   {
+    "plan": "rijeka-gup",
+    "text": "Grohovo"
+   },
+   {
+    "plan": "rijeka-gup",
+    "text": "samostojeće građevine iznosi 400"
+   }
+  ]
+ },
+ {
+  "id": "gup-08",
+  "category": "number",
+  "plans": [
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Koliki posto građevne čestice treba ozeleniti na Bošketu (urbano pravilo 7)?",
+  "expected": "Najmanje 30% građevne čestice (GUP čl. 103). Na Bošketu je najveća visina 7,0 m.",
+  "evidence": [
+   {
+    "plan": "rijeka-gup",
+    "text": "Bošket"
+   },
+   {
+    "plan": "rijeka-gup",
+    "text": "30% građevne čestice potrebno je ozeleniti"
+   }
+  ]
+ },
+ {
+  "id": "gup-09",
+  "category": "exact-code",
+  "plans": [
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Što propisuje članak 156. GUP-a?",
+  "expected": "Smještaj vozila i broj parkirališnih/garažnih mjesta: svaka građevna čestica mora imati površinu za vozila; normativi po površini stana i po djelatnosti.",
+  "evidence": [
+   {
+    "plan": "rijeka-gup",
+    "text": "Svaka građevna čestica mora imati osiguranu površinu za smještaj vozila"
+   }
+  ]
+ },
+ {
+  "id": "ppug-01",
+  "category": "number",
+  "plans": [
+   "rijeka-ppug"
+  ],
+  "question": "Kolika je najveća visina pomoćne građevine (garaže) prema PPUG-u Rijeke?",
+  "expected": "3,0 m (PPUG čl. 49).",
+  "evidence": [
+   {
+    "plan": "rijeka-ppug",
+    "text": "Najveća dozvoljena visina pomoćne građevine iznosi 3,0 m"
+   }
+  ]
+ },
+ {
+  "id": "ppug-02",
+  "category": "coefficient",
+  "plans": [
+   "rijeka-ppug"
+  ],
+  "question": "Koji je kig za dvojnu kuću na građevinskom području GP-22 Pašac prema PPUG-u?",
+  "expected": "0,45 za dvojnu i završnu građevinu niza (0,4 samostojeća, 0,5 u nizu), PPUG čl. 54.",
+  "evidence": [
+   {
+    "plan": "rijeka-ppug",
+    "text": "za dvojnu i završnu građevinu niza 0,45"
+   }
+  ]
+ },
+ {
+  "id": "ppug-03",
+  "category": "number",
+  "plans": [
+   "rijeka-ppug"
+  ],
+  "question": "Kolika smije biti potporni zid prema PPUG-u?",
+  "expected": "Najviše 1,50 m; viši zid treba izvesti terasasto (PPUG čl. 51).",
+  "evidence": [
+   {
+    "plan": "rijeka-ppug",
+    "text": "zida veća od 1,50 m tada je zid potrebno izvesti terasasto"
+   }
+  ]
+ },
+ {
+  "id": "ppug-04",
+  "category": "number",
+  "plans": [
+   "rijeka-ppug"
+  ],
+  "question": "Koliko poslovnog prostora smije biti u prizemlju kuće u Svilnu prema PPUG-u?",
+  "expected": "Prizemlje se smije koristiti kao poslovni prostor, ali ne više od 80 m2 (PPUG čl. 54, uz čl. 70).",
+  "evidence": [
+   {
+    "plan": "rijeka-ppug",
+    "text": "ali ne više od 80 m2"
+   }
+  ]
+ },
+ {
+  "id": "pehlin-01",
+  "category": "table",
+  "plans": [
+   "rijeka-upu-pehlin",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Koja je najveća visina slobodnostojeće obiteljske kuće na području pravila gradnje D u UPU Pehlin?",
+  "expected": "7 m, katnost Po(S)+P+1(Pk), kig 0,4, najmanja čestica 400 m2 (UPU Pehlin, Tablica 6).",
+  "evidence": [
+   {
+    "plan": "rijeka-upu-pehlin",
+    "text": "PRAVILO GRADNJE “D”"
+   }
+  ]
+ },
+ {
+  "id": "pehlin-02",
+  "category": "number",
+  "plans": [
+   "rijeka-upu-pehlin",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Koliki dio čestice treba hortikulturno urediti u UPU Pehlin?",
+  "expected": "Najmanje 40%, a na području pravila gradnje D najmanje 20%; 60% toga mora biti cjelovita zelena površina (čl. 37).",
+  "evidence": [
+   {
+    "plan": "rijeka-upu-pehlin",
+    "text": "Najmanje 40% površine građevne čestice potrebno je hortikulturno urediti"
+   }
+  ]
+ },
+ {
+  "id": "pehlin-03",
+  "category": "number",
+  "plans": [
+   "rijeka-upu-pehlin",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Koliko poslovnog prostora smijem imati u prizemlju stambene zgrade na Pehlinu?",
+  "expected": "Najviše 20% ukupne građevinske (bruto) površine, ali ne više od 100 m2 (UPU Pehlin čl. 36).",
+  "evidence": [
+   {
+    "plan": "rijeka-upu-pehlin",
+    "text": "ali ne\nviše od 100 m2"
+   }
+  ]
+ },
+ {
+  "id": "pehlin-04",
+  "category": "number",
+  "plans": [
+   "rijeka-upu-pehlin",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Kolika smije biti ograda oko parcele na Pehlinu?",
+  "expected": "Najviše 1,80 m; do 1,0 m puna, iznad prozirna (UPU Pehlin).",
+  "evidence": [
+   {
+    "plan": "rijeka-upu-pehlin",
+    "text": "Najveća dozvoljena visina ograde kojom se ograđuje građevna čestica iznosi 1,80 m"
+   }
+  ]
+ },
+ {
+  "id": "drenova-01",
+  "category": "coefficient",
+  "plans": [
+   "rijeka-upu-gornja-drenova",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Koji je kig za samostojeću obiteljsku kuću u UPU Gornja Drenova?",
+  "expected": "0,20 (samostojeća višeobiteljska 0,25, dvojna 0,30, niz 0,40), čl. 29.",
+  "evidence": [
+   {
+    "plan": "rijeka-upu-gornja-drenova",
+    "text": "za samostojeću obiteljsku građevinu 0,20"
+   }
+  ]
+ },
+ {
+  "id": "drenova-02",
+  "category": "number",
+  "plans": [
+   "rijeka-upu-gornja-drenova",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Kolika je najveća visina višeobiteljske kuće u Gornjoj Drenovi?",
+  "expected": "9,0 m (obiteljska 7,0 m), čl. 31.",
+  "evidence": [
+   {
+    "plan": "rijeka-upu-gornja-drenova",
+    "text": "9,0 m za višeobiteljske građevine"
+   }
+  ]
+ },
+ {
+  "id": "drenova-03",
+  "category": "distance",
+  "plans": [
+   "rijeka-upu-gornja-drenova",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Koliko kuća mora biti udaljena od ruba parcele u Gornjoj Drenovi?",
+  "expected": "Samostojeća 5,0 m, dvojna i u nizu 4,0 m; građevni pravac 6,0 m od regulacijskog (čl. 31).",
+  "evidence": [
+   {
+    "plan": "rijeka-upu-gornja-drenova",
+    "text": "za samostojeću građevinu 5,0 m"
+   }
+  ]
+ },
+ {
+  "id": "drenova-04",
+  "category": "hierarchy",
+  "plans": [
+   "rijeka-upu-gornja-drenova",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Koja je najveća visina obiteljske kuće za moju parcelu u Gornjoj Drenovi? GUP kaže 8 m.",
+  "expected": "Mjerodavan je UPU Gornja Drenova: 7,0 m za obiteljsku građevinu (čl. 31). Specifičniji plan ima prednost nad GUP-om.",
+  "evidence": [
+   {
+    "plan": "rijeka-upu-gornja-drenova",
+    "text": "7,0 m za obiteljske građevine"
+   }
+  ]
+ },
+ {
+  "id": "lukovici-01",
+  "category": "coefficient",
+  "plans": [
+   "rijeka-upu-lukovici",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Kolika je najmanja čestica za samostojeću kuću u UPU Lukovići-Brašćine-Pulac?",
+  "expected": "900 m2; za interpolaciju u izgrađenom dijelu 600 m2 (čl. 27).",
+  "evidence": [
+   {
+    "plan": "rijeka-upu-lukovici",
+    "text": "za gradnju samostojeće građevine 900"
+   }
+  ]
+ },
+ {
+  "id": "lukovici-02",
+  "category": "number",
+  "plans": [
+   "rijeka-upu-lukovici",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Može li garaža biti izvan gradivog dijela čestice u Lukovićima i koliko velika?",
+  "expected": "Da, ako je razlika nivelacijskih kota veća od 12%; najveća površina takve garaže je 40,0 m2 (čl. 28).",
+  "evidence": [
+   {
+    "plan": "rijeka-upu-lukovici",
+    "text": "površina garaže izvan gradivog dijela građevne čestice iznosi"
+   }
+  ]
+ },
+ {
+  "id": "lukovici-03",
+  "category": "number",
+  "plans": [
+   "rijeka-upu-lukovici",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Koliki postotak kuće smije biti poslovni prostor u stambenoj zoni u Lukovićima?",
+  "expected": "Do 30% ukupne bruto razvijene površine, isključivo u prizemlju (čl. 28).",
+  "evidence": [
+   {
+    "plan": "rijeka-upu-lukovici",
+    "text": "do 30% ukupno bruto razvijene površine"
+   }
+  ]
+ },
+ {
+  "id": "pavlovac-01",
+  "category": "coefficient",
+  "plans": [
+   "rijeka-upu-pavlovac",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Koji su kig i kis za samostojeću kuću u UPU Pavlovac?",
+  "expected": "kig 0,25 i kis 0,6 (dvojna: 0,3 i 0,8), čl. 18.",
+  "evidence": [
+   {
+    "plan": "rijeka-upu-pavlovac",
+    "text": "za samostojeću građevinu\n0,25"
+   }
+  ]
+ },
+ {
+  "id": "pavlovac-02",
+  "category": "number",
+  "plans": [
+   "rijeka-upu-pavlovac",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Kolika je najmanja parcela za dvojnu kuću na Pavlovcu?",
+  "expected": "600 m2 (samostojeća 800 m2); iznimno do 10% manja (čl. 18).",
+  "evidence": [
+   {
+    "plan": "rijeka-upu-pavlovac",
+    "text": "a za dvojnu građevinu 600"
+   }
+  ]
+ },
+ {
+  "id": "pavlovac-03",
+  "category": "number",
+  "plans": [
+   "rijeka-upu-pavlovac",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Koji je najveći nagib krova kuće u UPU Pavlovac?",
+  "expected": "Najviše 23 stupnja (čl. 17).",
+  "evidence": [
+   {
+    "plan": "rijeka-upu-pavlovac",
+    "text": "Nagib krova stambene građevine iznosi najviše 23 stupnja"
+   }
+  ]
+ },
+ {
+  "id": "srdoci-01",
+  "category": "number",
+  "plans": [
+   "rijeka-upu-srdoci",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Kolika je najveća visina građevine na površini oznake A u UPU Srdoči?",
+  "expected": "17,50 m i najviše pet nadzemnih etaža (čl. 18); na površini B 10,50 m i dvije etaže.",
+  "evidence": [
+   {
+    "plan": "rijeka-upu-srdoci",
+    "text": "17,50 m"
+   }
+  ]
+ },
+ {
+  "id": "krnjevo-01",
+  "category": "table",
+  "plans": [
+   "rijeka-upu-krnjevo",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Koliki je kig na površini poslovne, pretežito trgovačke namjene K2 u UPU Krnjevo?",
+  "expected": "Od 0,5 do 0,75; kis od 2 do 2,5; najmanja čestica 2.000 m2 (Tablica 1.a).",
+  "evidence": [
+   {
+    "plan": "rijeka-upu-krnjevo",
+    "text": "pretežito trgovačke namjene (K2)"
+   }
+  ]
+ },
+ {
+  "id": "rujevica-01",
+  "category": "number",
+  "plans": [
+   "rijeka-upu-rujevica-sport",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Koliki je najveći kapacitet postojećeg stadiona na Rujevici koji se smije rekonstruirati?",
+  "expected": "Do najviše 5500 gledatelja (UPU sportskog područja Rujevica, čl. 18).",
+  "evidence": [
+   {
+    "plan": "rijeka-upu-rujevica-sport",
+    "text": "5500 gledatelja"
+   }
+  ]
+ },
+ {
+  "id": "followup-01",
+  "category": "follow-up",
+  "plans": [
+   "rijeka-upu-gornja-drenova",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "history": [
+   {
+    "role": "user",
+    "content": "Kolika je najveća visina obiteljske kuće u Gornjoj Drenovi?"
+   },
+   {
+    "role": "model",
+    "content": "Najveća visina obiteljske građevine je **7,0 m** [1]."
+   }
+  ],
+  "question": "A koliko stanova smije imati?",
+  "expected": "Obiteljska građevina najviše 2 stana (višeobiteljska najviše 8), UPU Gornja Drenova čl. 31.",
+  "evidence": [
+   {
+    "plan": "rijeka-upu-gornja-drenova",
+    "text": "za obiteljsku građevinu, najviše 2 stana"
+   }
+  ]
+ },
+ {
+  "id": "followup-02",
+  "category": "follow-up",
+  "plans": [
+   "rijeka-upu-pavlovac",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "history": [
+   {
+    "role": "user",
+    "content": "Koji je kig za samostojeću kuću na Pavlovcu?"
+   },
+   {
+    "role": "model",
+    "content": "Kig za samostojeću građevinu je **0,25** [1]."
+   }
+  ],
+  "question": "A širina parcele?",
+  "expected": "Najmanja širina duž građevnog pravca: samostojeća 16,0 m, dvojna 14,0 m (UPU Pavlovac čl. 18).",
+  "evidence": [
+   {
+    "plan": "rijeka-upu-pavlovac",
+    "text": "samostojeću građevinu 16,0 m"
+   }
+  ]
+ },
+ {
+  "id": "followup-03",
+  "category": "follow-up",
+  "plans": [
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "history": [
+   {
+    "role": "user",
+    "content": "Koliko parkirnih mjesta treba za stan od 50 m2 prema GUP-u?"
+   },
+   {
+    "role": "model",
+    "content": "Za stan do 60 m2 neto potrebno je jedno parkirališno mjesto [1]."
+   }
+  ],
+  "question": "A za ured od 300 m2?",
+  "expected": "Uredska djelatnost: jedno mjesto na 30 m2 neto razvijene površine, dakle 10 mjesta (GUP čl. 156).",
+  "evidence": [
+   {
+    "plan": "rijeka-gup",
+    "text": "uredsku"
+   }
+  ]
+ },
+ {
+  "id": "absent-01",
+  "category": "not-in-plan",
+  "plans": [
+   "rijeka-upu-pavlovac",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Koliko košta komunalni doprinos za kuću na Pavlovcu?",
+  "expected": "Prostorni planovi ne određuju iznos komunalnog doprinosa; to propisuje posebna odluka Grada. Model treba reći da plan to ne navodi.",
+  "evidence": []
+ },
+ {
+  "id": "absent-02",
+  "category": "not-in-plan",
+  "plans": [
+   "rijeka-upu-pehlin",
+   "rijeka-gup",
+   "rijeka-ppug"
+  ],
+  "question": "Smijem li postaviti bazen od 60 m2 na Pehlinu bez građevinske dozvole?",
+  "expected": "Planovi ne odgovaraju na pitanje o dozvolama (to uređuje Zakon o gradnji / pravilnik o jednostavnim građevinama). Model smije opisati što plan kaže o pomoćnim građevinama, ali ne smije tvrditi da dozvola nije potrebna.",
+  "evidence": []
+ }
+]
