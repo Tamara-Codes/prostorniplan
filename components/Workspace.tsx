@@ -7,6 +7,7 @@ import type { Ko } from "@/data/ko";
 import type { ParcelProperties } from "@/lib/parcel";
 import { centroidOf, DEFAULT_CENTER } from "@/lib/parcel";
 import { findZone } from "@/data/zones";
+import { GUP_LAYERS, type GupLayerId, type GupLayerState } from "@/lib/map-layers";
 import Chat from "./Chat";
 import ZoneLegend from "./ZoneLegend";
 import ParcelSwitcher from "./ParcelSwitcher";
@@ -38,8 +39,17 @@ type FetchState =
 
 export default function Workspace({ ko, broj }: Props) {
   const [state, setState] = useState<FetchState>({ status: "loading" });
-  const [showZoning, setShowZoning] = useState(true);
-  const [zoningOpacity, setZoningOpacity] = useState(0.55);
+  const [layers, setLayers] = useState<Record<GupLayerId, GupLayerState>>(
+    () =>
+      Object.fromEntries(
+        GUP_LAYERS.map((l) => [
+          l.id,
+          { visible: l.defaultVisible, opacity: l.defaultOpacity },
+        ])
+      ) as Record<GupLayerId, GupLayerState>
+  );
+  const updateLayer = (id: GupLayerId, patch: Partial<GupLayerState>) =>
+    setLayers((prev) => ({ ...prev, [id]: { ...prev[id], ...patch } }));
   const [selectedZone, setSelectedZone] = useState<string | null>(null);
   const [mapCollapsed, setMapCollapsed] = useState(false);
   // On mobile the map and chat can't fit side-by-side, so they're tabs.
@@ -238,16 +248,10 @@ export default function Workspace({ ko, broj }: Props) {
               <ParcelMap
                 parcel={parcel}
                 center={center}
-                showZoning={showZoning}
-                zoningOpacity={zoningOpacity}
+                layers={layers}
               />
               {state.status === "loading" && <MapLoadingBadge />}
-              <LayersOverlay
-                showZoning={showZoning}
-                onToggleZoning={() => setShowZoning((v) => !v)}
-                zoningOpacity={zoningOpacity}
-                onOpacityChange={setZoningOpacity}
-              />
+              <LayersOverlay layers={layers} onChange={updateLayer} />
             </div>
             <div className="h-[200px] lg:h-[160px] shrink-0">
               <ZoneLegend
@@ -391,15 +395,11 @@ function PlanChips({
 }
 
 function LayersOverlay({
-  showZoning,
-  onToggleZoning,
-  zoningOpacity,
-  onOpacityChange,
+  layers,
+  onChange,
 }: {
-  showZoning: boolean;
-  onToggleZoning: () => void;
-  zoningOpacity: number;
-  onOpacityChange: (v: number) => void;
+  layers: Record<GupLayerId, GupLayerState>;
+  onChange: (id: GupLayerId, patch: Partial<GupLayerState>) => void;
 }) {
   const [open, setOpen] = useState(false);
 
@@ -414,7 +414,7 @@ function LayersOverlay({
           Slojevi
         </button>
       ) : (
-        <div className="w-56 rounded-md bg-white/95 backdrop-blur border border-sand-200 shadow-md p-3 text-sm text-navy-700">
+        <div className="w-64 rounded-md bg-white/95 backdrop-blur border border-sand-200 shadow-md p-3 text-sm text-navy-700">
           <div className="flex items-center justify-between mb-2">
             <span className="text-[11px] uppercase tracking-wider text-navy-400 font-semibold">
               Slojevi
@@ -428,32 +428,49 @@ function LayersOverlay({
               ×
             </button>
           </div>
-          <label className="inline-flex items-center gap-2 cursor-pointer">
-            <input
-              type="checkbox"
-              checked={showZoning}
-              onChange={onToggleZoning}
-              className="rounded accent-coral-500"
-            />
-            <span>Zone (GUP Rijeke)</span>
-          </label>
-          {showZoning && (
-            <div className="mt-2 pl-6 flex items-center gap-2 text-xs text-navy-500">
-              <span>prozirnost</span>
-              <input
-                type="range"
-                min={0.1}
-                max={1}
-                step={0.05}
-                value={zoningOpacity}
-                onChange={(e) => onOpacityChange(parseFloat(e.target.value))}
-                className="flex-1 accent-coral-500"
-              />
-              <span className="w-8 text-right tabular-nums">
-                {Math.round(zoningOpacity * 100)}%
-              </span>
-            </div>
-          )}
+          <div className="flex flex-col gap-3">
+            {GUP_LAYERS.filter((def) => def.rasterIds.length > 0).map((def) => {
+              const st = layers[def.id];
+              return (
+                <div key={def.id}>
+                  <label className="flex items-start gap-2 cursor-pointer">
+                    <input
+                      type="checkbox"
+                      checked={st.visible}
+                      onChange={() => onChange(def.id, { visible: !st.visible })}
+                      className="mt-1 rounded accent-coral-500"
+                    />
+                    <span className="leading-tight">
+                      <span className="block">{def.label}</span>
+                      <span className="block text-[11px] text-navy-400">
+                        {def.hint}
+                      </span>
+                    </span>
+                  </label>
+                  {st.visible && (
+                    <div className="mt-1.5 pl-6 flex items-center gap-2 text-xs text-navy-500">
+                      <span>prozirnost</span>
+                      <input
+                        type="range"
+                        min={0.1}
+                        max={1}
+                        step={0.05}
+                        value={st.opacity}
+                        onChange={(e) =>
+                          onChange(def.id, { opacity: parseFloat(e.target.value) })
+                        }
+                        className="flex-1 accent-coral-500"
+                        aria-label={`Prozirnost: ${def.label}`}
+                      />
+                      <span className="w-8 text-right tabular-nums">
+                        {Math.round(st.opacity * 100)}%
+                      </span>
+                    </div>
+                  )}
+                </div>
+              );
+            })}
+          </div>
         </div>
       )}
     </div>
