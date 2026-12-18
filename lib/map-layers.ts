@@ -21,7 +21,11 @@
 export const GUP_IMAGE_SERVER =
   "https://gisportal.pgz.hr/server/rest/services/UI/PGZ_MD_RASTER_4GUP/ImageServer";
 
-export type GupLayerId = "namjena" | "urbana-pravila";
+export type GupLayerId =
+  | "namjena"
+  | "oblici-koristenja"
+  | "nacin-gradnje"
+  | "urbana-pravila";
 
 export type GupLayerState = { visible: boolean; opacity: number };
 
@@ -54,13 +58,48 @@ const LAND_USE_RASTER_IDS = [
   7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
 ] as const;
 
-/**
- * Karte 4.5–4.7 — Uvjeti korištenja, uređenja i zaštite površina:
- * oblici korištenja i način gradnje ("urbana pravila").
+/*
+ * Karte 4.5–4.7 — Oblici korištenja i način gradnje. These are three
+ * separate maps of the same area, so each gets its own layer (a single
+ * lock list would only ever show whichever map comes first).
+ * 1576 splits each map into tiled sheets (e.g. 1576_karta47-2_3); older
+ * editions only fill gaps. Karta 4.7.1 (1576_karta471, područja
+ * zajedničkih obilježja) is a different map and is left out.
  */
-const URBAN_RULES_RASTER_IDS: readonly number[] = [
-  // URBAN_RULES_IDS_PLACEHOLDER
-];
+
+/** Karta 4.5 — oblici korištenja (incl. mreža mikrocentara). */
+const USE_FORMS_RASTER_IDS = [
+  // 1576 — 1576_karta45-1_1..8, 45-2_1..6
+  264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277,
+  // 1444 — 1444_karta45
+  103,
+  // 80 — 80_karta45
+  37,
+] as const;
+
+/** Karta 4.6 — način gradnje (incl. potezi urbaniteta, područja nebodera). */
+const BUILDING_MODE_RASTER_IDS = [
+  // 1576 — 1576_karta46-1_1..6, 46-2_1..7
+  278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290,
+  // 1444 — 1444_karta46-1..5
+  104, 105, 106, 107, 108,
+  // 80 — 80_karta46
+  38,
+] as const;
+
+/** Karta 4.7 — urbana pravila (numbered rules 1–19, čl. 90.–128a. odluke). */
+const URBAN_RULES_RASTER_IDS = [
+  // 1576 — 1576_karta47-1_1..6, 47-2_1..4, 47-3_1..4
+  291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304,
+  // 1444 — 1444_karta47-1..5
+  109, 110, 111, 112, 113,
+  // 1232 — 1232_karta47
+  79,
+  // 905 — 905_karta47
+  49,
+  // 80 — 80_karta47
+  39,
+] as const;
 
 export const GUP_LAYERS: readonly GupLayerDef[] = [
   {
@@ -75,8 +114,26 @@ export const GUP_LAYERS: readonly GupLayerDef[] = [
   {
     id: "urbana-pravila",
     label: "Urbana pravila",
-    hint: "GUP Rijeke, karte 4.5–4.7 · oblici korištenja i način gradnje",
+    hint: "GUP Rijeke, karta 4.7 · broj urbanog pravila",
     rasterIds: URBAN_RULES_RASTER_IDS,
+    zIndex: 380,
+    defaultVisible: false,
+    defaultOpacity: 0.6,
+  },
+  {
+    id: "nacin-gradnje",
+    label: "Način gradnje",
+    hint: "GUP Rijeke, karta 4.6 · potezi urbaniteta, neboderi",
+    rasterIds: BUILDING_MODE_RASTER_IDS,
+    zIndex: 370,
+    defaultVisible: false,
+    defaultOpacity: 0.6,
+  },
+  {
+    id: "oblici-koristenja",
+    label: "Oblici korištenja",
+    hint: "GUP Rijeke, karta 4.5 · mikrocentri",
+    rasterIds: USE_FORMS_RASTER_IDS,
     zIndex: 360,
     defaultVisible: false,
     defaultOpacity: 0.6,
